@@ -1,11 +1,11 @@
 window.__VPN_SUMMARY__ = {
-  "generated_at": "2026-12-28 03:29:41",
+  "generated_at": "2026-12-28 08:11:57",
   "subscription": {
     "name": "URAN VPN",
     "update_interval_hours": 1,
     "update_interval_seconds": 3600,
     "web_page_url": "https://uiran23.github.io/free-vpn-subscriptions/",
-    "generated_at": "2026-12-28 03:18 UTC"
+    "generated_at": "2026-12-28 08:02 UTC"
   },
   "protocols": {
     "allowed": [
@@ -14,14 +14,14 @@ window.__VPN_SUMMARY__ = {
     ]
   },
   "mihomo_nodes": {
-    "all": 176,
-    "normal": 151,
-    "bwl": 25
+    "all": 126,
+    "normal": 112,
+    "bwl": 14
   },
   "sing_box_nodes": {
-    "all": 176,
-    "normal": 151,
-    "bwl": 25
+    "all": 126,
+    "normal": 112,
+    "bwl": 14
   },
   "countries": {
     "all": [
@@ -29,49 +29,35 @@ window.__VPN_SUMMARY__ = {
         "code": "US",
         "flag": "🇺🇸",
         "country": "США",
-        "count": 47,
+        "count": 40,
         "file": "xray-countries/all/US-США.txt"
       },
       {
         "code": "DE",
         "flag": "🇩🇪",
         "country": "Германия",
-        "count": 21,
+        "count": 12,
         "file": "xray-countries/all/DE-Германия.txt"
       },
       {
         "code": "NL",
         "flag": "🇳🇱",
         "country": "Нидерланды",
-        "count": 16,
+        "count": 12,
         "file": "xray-countries/all/NL-Нидерланды.txt"
       },
       {
         "code": "SG",
         "flag": "🇸🇬",
         "country": "Сингапур",
-        "count": 11,
+        "count": 8,
         "file": "xray-countries/all/SG-Сингапур.txt"
-      },
-      {
-        "code": "FI",
-        "flag": "🇫🇮",
-        "country": "Финляндия",
-        "count": 9,
-        "file": "xray-countries/all/FI-Финляндия.txt"
-      },
-      {
-        "code": "PL",
-        "flag": "🇵🇱",
-        "country": "Польша",
-        "count": 9,
-        "file": "xray-countries/all/PL-Польша.txt"
       },
       {
         "code": "FR",
         "flag": "🇫🇷",
         "country": "Франция",
-        "count": 8,
+        "count": 6,
         "file": "xray-countries/all/FR-Франция.txt"
       },
       {
@@ -80,13 +66,6 @@ window.__VPN_SUMMARY__ = {
         "country": "Швеция",
         "count": 6,
         "file": "xray-countries/all/SE-Швеция.txt"
-      },
-      {
-        "code": "HK",
-        "flag": "🇭🇰",
-        "country": "Гонконг",
-        "count": 5,
-        "file": "xray-countries/all/HK-Гонконг.txt"
       },
       {
         "code": "JP",
@@ -103,39 +82,60 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/all/BR-Бразилия.txt"
       },
       {
-        "code": "GB",
-        "flag": "🇬🇧",
-        "country": "Великобритания",
+        "code": "HK",
+        "flag": "🇭🇰",
+        "country": "Гонконг",
         "count": 4,
-        "file": "xray-countries/all/GB-Великобритания.txt"
-      },
-      {
-        "code": "EE",
-        "flag": "🇪🇪",
-        "country": "Эстония",
-        "count": 3,
-        "file": "xray-countries/all/EE-Эстония.txt"
+        "file": "xray-countries/all/HK-Гонконг.txt"
       },
       {
         "code": "ES",
         "flag": "🇪🇸",
         "country": "Испания",
-        "count": 2,
+        "count": 3,
         "file": "xray-countries/all/ES-Испания.txt"
       },
       {
         "code": "IT",
         "flag": "🇮🇹",
         "country": "Италия",
-        "count": 2,
+        "count": 3,
         "file": "xray-countries/all/IT-Италия.txt"
       },
       {
-        "code": "NO",
-        "flag": "🇳🇴",
-        "country": "Норвегия",
+        "code": "PL",
+        "flag": "🇵🇱",
+        "country": "Польша",
+        "count": 3,
+        "file": "xray-countries/all/PL-Польша.txt"
+      },
+      {
+        "code": "FI",
+        "flag": "🇫🇮",
+        "country": "Финляндия",
         "count": 2,
-        "file": "xray-countries/all/NO-Норвегия.txt"
+        "file": "xray-countries/all/FI-Финляндия.txt"
+      },
+      {
+        "code": "KR",
+        "flag": "🇰🇷",
+        "country": "Корея",
+        "count": 2,
+        "file": "xray-countries/all/KR-Корея.txt"
+      },
+      {
+        "code": "KZ",
+        "flag": "🇰🇿",
+        "country": "Казахстан",
+        "count": 2,
+        "file": "xray-countries/all/KZ-Казахстан.txt"
+      },
+      {
+        "code": "RO",
+        "flag": "🇷🇴",
+        "country": "Румыния",
+        "count": 2,
+        "file": "xray-countries/all/RO-Румыния.txt"
       },
       {
         "code": "AU",
@@ -145,25 +145,11 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/all/AU-Австралия.txt"
       },
       {
-        "code": "BE",
-        "flag": "🇧🇪",
-        "country": "Бельгия",
-        "count": 1,
-        "file": "xray-countries/all/BE-Бельгия.txt"
-      },
-      {
         "code": "BG",
         "flag": "🇧🇬",
         "country": "Болгария",
         "count": 1,
         "file": "xray-countries/all/BG-Болгария.txt"
-      },
-      {
-        "code": "CA",
-        "flag": "🇨🇦",
-        "country": "Канада",
-        "count": 1,
-        "file": "xray-countries/all/CA-Канада.txt"
       },
       {
         "code": "CH",
@@ -187,18 +173,18 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/all/CZ-Чехия.txt"
       },
       {
-        "code": "DK",
-        "flag": "🇩🇰",
-        "country": "Дания",
+        "code": "EE",
+        "flag": "🇪🇪",
+        "country": "Эстония",
         "count": 1,
-        "file": "xray-countries/all/DK-Дания.txt"
+        "file": "xray-countries/all/EE-Эстония.txt"
       },
       {
-        "code": "IL",
-        "flag": "🇮🇱",
-        "country": "Израиль",
+        "code": "GB",
+        "flag": "🇬🇧",
+        "country": "Великобритания",
         "count": 1,
-        "file": "xray-countries/all/IL-Израиль.txt"
+        "file": "xray-countries/all/GB-Великобритания.txt"
       },
       {
         "code": "IN",
@@ -208,18 +194,11 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/all/IN-Индия.txt"
       },
       {
-        "code": "KR",
-        "flag": "🇰🇷",
-        "country": "Корея",
+        "code": "LU",
+        "flag": "🇱🇺",
+        "country": "Люксембург",
         "count": 1,
-        "file": "xray-countries/all/KR-Корея.txt"
-      },
-      {
-        "code": "KZ",
-        "flag": "🇰🇿",
-        "country": "Казахстан",
-        "count": 1,
-        "file": "xray-countries/all/KZ-Казахстан.txt"
+        "file": "xray-countries/all/LU-Люксембург.txt"
       },
       {
         "code": "NG",
@@ -229,20 +208,6 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/all/NG-NG.txt"
       },
       {
-        "code": "RO",
-        "flag": "🇷🇴",
-        "country": "Румыния",
-        "count": 1,
-        "file": "xray-countries/all/RO-Румыния.txt"
-      },
-      {
-        "code": "RU",
-        "flag": "🇷🇺",
-        "country": "Россия",
-        "count": 1,
-        "file": "xray-countries/all/RU-Россия.txt"
-      },
-      {
         "code": "SA",
         "flag": "🇸🇦",
         "country": "SA",
@@ -250,46 +215,11 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/all/SA-SA.txt"
       },
       {
-        "code": "TH",
-        "flag": "🇹🇭",
-        "country": "Таиланд",
-        "count": 1,
-        "file": "xray-countries/all/TH-Таиланд.txt"
-      },
-      {
-        "code": "TM",
-        "flag": "🇹🇲",
-        "country": "TM",
-        "count": 1,
-        "file": "xray-countries/all/TM-TM.txt"
-      },
-      {
-        "code": "TR",
-        "flag": "🇹🇷",
-        "country": "Турция",
-        "count": 1,
-        "file": "xray-countries/all/TR-Турция.txt"
-      },
-      {
         "code": "TW",
         "flag": "🇹🇼",
         "country": "Тайвань",
         "count": 1,
         "file": "xray-countries/all/TW-Тайвань.txt"
-      },
-      {
-        "code": "VN",
-        "flag": "🇻🇳",
-        "country": "Вьетнам",
-        "count": 1,
-        "file": "xray-countries/all/VN-Вьетнам.txt"
-      },
-      {
-        "code": "ZA",
-        "flag": "🇿🇦",
-        "country": "ЮАР",
-        "count": 1,
-        "file": "xray-countries/all/ZA-ЮАР.txt"
       }
     ],
     "normal": [
@@ -297,43 +227,29 @@ window.__VPN_SUMMARY__ = {
         "code": "US",
         "flag": "🇺🇸",
         "country": "США",
-        "count": 40,
+        "count": 34,
         "file": "xray-countries/normal/US-США.txt"
       },
       {
         "code": "DE",
         "flag": "🇩🇪",
         "country": "Германия",
-        "count": 20,
+        "count": 12,
         "file": "xray-countries/normal/DE-Германия.txt"
       },
       {
         "code": "NL",
         "flag": "🇳🇱",
         "country": "Нидерланды",
-        "count": 13,
+        "count": 9,
         "file": "xray-countries/normal/NL-Нидерланды.txt"
       },
       {
         "code": "SG",
         "flag": "🇸🇬",
         "country": "Сингапур",
-        "count": 11,
+        "count": 8,
         "file": "xray-countries/normal/SG-Сингапур.txt"
-      },
-      {
-        "code": "FR",
-        "flag": "🇫🇷",
-        "country": "Франция",
-        "count": 6,
-        "file": "xray-countries/normal/FR-Франция.txt"
-      },
-      {
-        "code": "PL",
-        "flag": "🇵🇱",
-        "country": "Польша",
-        "count": 6,
-        "file": "xray-countries/normal/PL-Польша.txt"
       },
       {
         "code": "SE",
@@ -343,18 +259,11 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/normal/SE-Швеция.txt"
       },
       {
-        "code": "FI",
-        "flag": "🇫🇮",
-        "country": "Финляндия",
+        "code": "FR",
+        "flag": "🇫🇷",
+        "country": "Франция",
         "count": 5,
-        "file": "xray-countries/normal/FI-Финляндия.txt"
-      },
-      {
-        "code": "HK",
-        "flag": "🇭🇰",
-        "country": "Гонконг",
-        "count": 5,
-        "file": "xray-countries/normal/HK-Гонконг.txt"
+        "file": "xray-countries/normal/FR-Франция.txt"
       },
       {
         "code": "JP",
@@ -371,18 +280,18 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/normal/BR-Бразилия.txt"
       },
       {
-        "code": "GB",
-        "flag": "🇬🇧",
-        "country": "Великобритания",
-        "count": 3,
-        "file": "xray-countries/normal/GB-Великобритания.txt"
+        "code": "HK",
+        "flag": "🇭🇰",
+        "country": "Гонконг",
+        "count": 4,
+        "file": "xray-countries/normal/HK-Гонконг.txt"
       },
       {
-        "code": "EE",
-        "flag": "🇪🇪",
-        "country": "Эстония",
-        "count": 2,
-        "file": "xray-countries/normal/EE-Эстония.txt"
+        "code": "IT",
+        "flag": "🇮🇹",
+        "country": "Италия",
+        "count": 3,
+        "file": "xray-countries/normal/IT-Италия.txt"
       },
       {
         "code": "ES",
@@ -392,18 +301,32 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/normal/ES-Испания.txt"
       },
       {
-        "code": "IT",
-        "flag": "🇮🇹",
-        "country": "Италия",
+        "code": "FI",
+        "flag": "🇫🇮",
+        "country": "Финляндия",
         "count": 2,
-        "file": "xray-countries/normal/IT-Италия.txt"
+        "file": "xray-countries/normal/FI-Финляндия.txt"
       },
       {
-        "code": "NO",
-        "flag": "🇳🇴",
-        "country": "Норвегия",
+        "code": "KR",
+        "flag": "🇰🇷",
+        "country": "Корея",
         "count": 2,
-        "file": "xray-countries/normal/NO-Норвегия.txt"
+        "file": "xray-countries/normal/KR-Корея.txt"
+      },
+      {
+        "code": "KZ",
+        "flag": "🇰🇿",
+        "country": "Казахстан",
+        "count": 2,
+        "file": "xray-countries/normal/KZ-Казахстан.txt"
+      },
+      {
+        "code": "RO",
+        "flag": "🇷🇴",
+        "country": "Румыния",
+        "count": 2,
+        "file": "xray-countries/normal/RO-Румыния.txt"
       },
       {
         "code": "AU",
@@ -413,25 +336,11 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/normal/AU-Австралия.txt"
       },
       {
-        "code": "BE",
-        "flag": "🇧🇪",
-        "country": "Бельгия",
-        "count": 1,
-        "file": "xray-countries/normal/BE-Бельгия.txt"
-      },
-      {
         "code": "BG",
         "flag": "🇧🇬",
         "country": "Болгария",
         "count": 1,
         "file": "xray-countries/normal/BG-Болгария.txt"
-      },
-      {
-        "code": "CA",
-        "flag": "🇨🇦",
-        "country": "Канада",
-        "count": 1,
-        "file": "xray-countries/normal/CA-Канада.txt"
       },
       {
         "code": "CH",
@@ -455,32 +364,25 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/normal/CZ-Чехия.txt"
       },
       {
-        "code": "DK",
-        "flag": "🇩🇰",
-        "country": "Дания",
+        "code": "EE",
+        "flag": "🇪🇪",
+        "country": "Эстония",
         "count": 1,
-        "file": "xray-countries/normal/DK-Дания.txt"
+        "file": "xray-countries/normal/EE-Эстония.txt"
       },
       {
-        "code": "IL",
-        "flag": "🇮🇱",
-        "country": "Израиль",
+        "code": "GB",
+        "flag": "🇬🇧",
+        "country": "Великобритания",
         "count": 1,
-        "file": "xray-countries/normal/IL-Израиль.txt"
+        "file": "xray-countries/normal/GB-Великобритания.txt"
       },
       {
-        "code": "KR",
-        "flag": "🇰🇷",
-        "country": "Корея",
+        "code": "LU",
+        "flag": "🇱🇺",
+        "country": "Люксембург",
         "count": 1,
-        "file": "xray-countries/normal/KR-Корея.txt"
-      },
-      {
-        "code": "KZ",
-        "flag": "🇰🇿",
-        "country": "Казахстан",
-        "count": 1,
-        "file": "xray-countries/normal/KZ-Казахстан.txt"
+        "file": "xray-countries/normal/LU-Люксембург.txt"
       },
       {
         "code": "NG",
@@ -490,18 +392,11 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/normal/NG-NG.txt"
       },
       {
-        "code": "RO",
-        "flag": "🇷🇴",
-        "country": "Румыния",
+        "code": "PL",
+        "flag": "🇵🇱",
+        "country": "Польша",
         "count": 1,
-        "file": "xray-countries/normal/RO-Румыния.txt"
-      },
-      {
-        "code": "RU",
-        "flag": "🇷🇺",
-        "country": "Россия",
-        "count": 1,
-        "file": "xray-countries/normal/RU-Россия.txt"
+        "file": "xray-countries/normal/PL-Польша.txt"
       },
       {
         "code": "SA",
@@ -511,32 +406,11 @@ window.__VPN_SUMMARY__ = {
         "file": "xray-countries/normal/SA-SA.txt"
       },
       {
-        "code": "TH",
-        "flag": "🇹🇭",
-        "country": "Таиланд",
-        "count": 1,
-        "file": "xray-countries/normal/TH-Таиланд.txt"
-      },
-      {
-        "code": "TM",
-        "flag": "🇹🇲",
-        "country": "TM",
-        "count": 1,
-        "file": "xray-countries/normal/TM-TM.txt"
-      },
-      {
         "code": "TW",
         "flag": "🇹🇼",
         "country": "Тайвань",
         "count": 1,
         "file": "xray-countries/normal/TW-Тайвань.txt"
-      },
-      {
-        "code": "VN",
-        "flag": "🇻🇳",
-        "country": "Вьетнам",
-        "count": 1,
-        "file": "xray-countries/normal/VN-Вьетнам.txt"
       }
     ],
     "bwl": [
@@ -544,15 +418,8 @@ window.__VPN_SUMMARY__ = {
         "code": "US",
         "flag": "🇺🇸",
         "country": "США",
-        "count": 7,
+        "count": 6,
         "file": "xray-countries/bwl/US-США.txt"
-      },
-      {
-        "code": "FI",
-        "flag": "🇫🇮",
-        "country": "Финляндия",
-        "count": 4,
-        "file": "xray-countries/bwl/FI-Финляндия.txt"
       },
       {
         "code": "NL",
@@ -565,36 +432,22 @@ window.__VPN_SUMMARY__ = {
         "code": "PL",
         "flag": "🇵🇱",
         "country": "Польша",
-        "count": 3,
+        "count": 2,
         "file": "xray-countries/bwl/PL-Польша.txt"
+      },
+      {
+        "code": "ES",
+        "flag": "🇪🇸",
+        "country": "Испания",
+        "count": 1,
+        "file": "xray-countries/bwl/ES-Испания.txt"
       },
       {
         "code": "FR",
         "flag": "🇫🇷",
         "country": "Франция",
-        "count": 2,
+        "count": 1,
         "file": "xray-countries/bwl/FR-Франция.txt"
-      },
-      {
-        "code": "DE",
-        "flag": "🇩🇪",
-        "country": "Германия",
-        "count": 1,
-        "file": "xray-countries/bwl/DE-Германия.txt"
-      },
-      {
-        "code": "EE",
-        "flag": "🇪🇪",
-        "country": "Эстония",
-        "count": 1,
-        "file": "xray-countries/bwl/EE-Эстония.txt"
-      },
-      {
-        "code": "GB",
-        "flag": "🇬🇧",
-        "country": "Великобритания",
-        "count": 1,
-        "file": "xray-countries/bwl/GB-Великобритания.txt"
       },
       {
         "code": "IN",
@@ -602,42 +455,28 @@ window.__VPN_SUMMARY__ = {
         "country": "Индия",
         "count": 1,
         "file": "xray-countries/bwl/IN-Индия.txt"
-      },
-      {
-        "code": "TR",
-        "flag": "🇹🇷",
-        "country": "Турция",
-        "count": 1,
-        "file": "xray-countries/bwl/TR-Турция.txt"
-      },
-      {
-        "code": "ZA",
-        "flag": "🇿🇦",
-        "country": "ЮАР",
-        "count": 1,
-        "file": "xray-countries/bwl/ZA-ЮАР.txt"
       }
     ]
   },
   "countries_published": true,
   "exit_probe": {
-    "tested": 1454,
-    "ok": 343,
-    "normal": 226,
-    "bwl": 117
+    "tested": 1386,
+    "ok": 261,
+    "normal": 192,
+    "bwl": 69
   },
   "service_probe": {
-    "tested": 343,
+    "tested": 261,
     "filter": {
       "enabled": true,
       "normal_min_ok": 1,
       "bwl_min_ok": 1,
-      "before_normal": 226,
-      "before_bwl": 117,
-      "kept_normal": 214,
-      "kept_bwl": 111,
-      "dropped_normal": 12,
-      "dropped_bwl": 6,
+      "before_normal": 192,
+      "before_bwl": 69,
+      "kept_normal": 186,
+      "kept_bwl": 68,
+      "dropped_normal": 6,
+      "dropped_bwl": 1,
       "targets": [
         "telegram",
         "discord",
@@ -651,96 +490,96 @@ window.__VPN_SUMMARY__ = {
         "telegram": {
           "name": "Telegram",
           "url": "https://telegram.org/",
-          "total_nodes": 226,
-          "tested": 226,
+          "total_nodes": 192,
+          "tested": 192,
           "skipped": 0,
-          "ok": 206,
-          "avg_ms": 1083
+          "ok": 178,
+          "avg_ms": 1283
         },
         "discord": {
           "name": "Discord",
           "url": "https://discord.com/api/v10/gateway",
-          "total_nodes": 226,
-          "tested": 226,
+          "total_nodes": 192,
+          "tested": 192,
           "skipped": 0,
-          "ok": 202,
-          "avg_ms": 846
+          "ok": 178,
+          "avg_ms": 908
         },
         "youtube": {
           "name": "YouTube",
           "url": "https://www.youtube.com/generate_204",
-          "total_nodes": 226,
-          "tested": 226,
+          "total_nodes": 192,
+          "tested": 192,
           "skipped": 0,
-          "ok": 207,
-          "avg_ms": 800
+          "ok": 174,
+          "avg_ms": 960
         },
         "github": {
           "name": "GitHub",
           "url": "https://api.github.com/zen",
-          "total_nodes": 226,
-          "tested": 226,
+          "total_nodes": 192,
+          "tested": 192,
           "skipped": 0,
-          "ok": 205,
-          "avg_ms": 822
+          "ok": 177,
+          "avg_ms": 1021
         },
         "gemini": {
           "name": "Gemini API",
           "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent",
-          "total_nodes": 226,
-          "tested": 16,
-          "skipped": 210,
+          "total_nodes": 192,
+          "tested": 31,
+          "skipped": 161,
           "ok": 0,
           "avg_ms": null,
           "region_ok": 0,
-          "eligible": 225,
+          "eligible": 192,
           "cached": 0,
-          "live_tested": 16
+          "live_tested": 31
         }
       },
       "bwl": {
         "telegram": {
           "name": "Telegram",
           "url": "https://telegram.org/",
-          "total_nodes": 117,
-          "tested": 117,
+          "total_nodes": 69,
+          "tested": 69,
           "skipped": 0,
-          "ok": 101,
-          "avg_ms": 1141
+          "ok": 65,
+          "avg_ms": 1085
         },
         "discord": {
           "name": "Discord",
           "url": "https://discord.com/api/v10/gateway",
-          "total_nodes": 117,
-          "tested": 117,
+          "total_nodes": 69,
+          "tested": 69,
           "skipped": 0,
-          "ok": 102,
-          "avg_ms": 914
+          "ok": 68,
+          "avg_ms": 868
         },
         "youtube": {
           "name": "YouTube",
           "url": "https://www.youtube.com/generate_204",
-          "total_nodes": 117,
-          "tested": 117,
+          "total_nodes": 69,
+          "tested": 69,
           "skipped": 0,
-          "ok": 104,
-          "avg_ms": 877
+          "ok": 65,
+          "avg_ms": 915
         },
         "github": {
           "name": "GitHub",
           "url": "https://api.github.com/zen",
-          "total_nodes": 117,
-          "tested": 117,
+          "total_nodes": 69,
+          "tested": 69,
           "skipped": 0,
-          "ok": 101,
-          "avg_ms": 879
+          "ok": 64,
+          "avg_ms": 822
         },
         "gemini": {
           "name": "Gemini API",
           "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent",
-          "total_nodes": 117,
+          "total_nodes": 69,
           "tested": 0,
-          "skipped": 117,
+          "skipped": 69,
           "ok": 0,
           "avg_ms": null,
           "region_ok": 0,
@@ -755,96 +594,96 @@ window.__VPN_SUMMARY__ = {
         "telegram": {
           "name": "Telegram",
           "url": "https://telegram.org/",
-          "total_nodes": 151,
-          "tested": 151,
+          "total_nodes": 112,
+          "tested": 112,
           "skipped": 0,
-          "ok": 145,
-          "avg_ms": 960
+          "ok": 105,
+          "avg_ms": 1305
         },
         "discord": {
           "name": "Discord",
           "url": "https://discord.com/api/v10/gateway",
-          "total_nodes": 151,
-          "tested": 151,
+          "total_nodes": 112,
+          "tested": 112,
           "skipped": 0,
-          "ok": 141,
-          "avg_ms": 754
+          "ok": 106,
+          "avg_ms": 960
         },
         "youtube": {
           "name": "YouTube",
           "url": "https://www.youtube.com/generate_204",
-          "total_nodes": 151,
-          "tested": 151,
+          "total_nodes": 112,
+          "tested": 112,
           "skipped": 0,
-          "ok": 146,
-          "avg_ms": 740
+          "ok": 104,
+          "avg_ms": 930
         },
         "github": {
           "name": "GitHub",
           "url": "https://api.github.com/zen",
-          "total_nodes": 151,
-          "tested": 151,
+          "total_nodes": 112,
+          "tested": 112,
           "skipped": 0,
-          "ok": 142,
-          "avg_ms": 764
+          "ok": 106,
+          "avg_ms": 1032
         },
         "gemini": {
           "name": "Gemini API",
           "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent",
-          "total_nodes": 151,
-          "tested": 13,
-          "skipped": 138,
+          "total_nodes": 112,
+          "tested": 9,
+          "skipped": 103,
           "ok": 0,
           "avg_ms": null,
           "region_ok": 0,
-          "eligible": 150,
+          "eligible": 112,
           "cached": 0,
-          "live_tested": 13
+          "live_tested": 9
         }
       },
       "bwl": {
         "telegram": {
           "name": "Telegram",
           "url": "https://telegram.org/",
-          "total_nodes": 25,
-          "tested": 25,
+          "total_nodes": 14,
+          "tested": 14,
           "skipped": 0,
-          "ok": 20,
-          "avg_ms": 1072
+          "ok": 12,
+          "avg_ms": 1129
         },
         "discord": {
           "name": "Discord",
           "url": "https://discord.com/api/v10/gateway",
-          "total_nodes": 25,
-          "tested": 25,
+          "total_nodes": 14,
+          "tested": 14,
           "skipped": 0,
-          "ok": 23,
-          "avg_ms": 977
+          "ok": 14,
+          "avg_ms": 1198
         },
         "youtube": {
           "name": "YouTube",
           "url": "https://www.youtube.com/generate_204",
-          "total_nodes": 25,
-          "tested": 25,
+          "total_nodes": 14,
+          "tested": 14,
           "skipped": 0,
-          "ok": 21,
-          "avg_ms": 1159
+          "ok": 12,
+          "avg_ms": 1193
         },
         "github": {
           "name": "GitHub",
           "url": "https://api.github.com/zen",
-          "total_nodes": 25,
-          "tested": 25,
+          "total_nodes": 14,
+          "tested": 14,
           "skipped": 0,
-          "ok": 22,
-          "avg_ms": 1128
+          "ok": 11,
+          "avg_ms": 802
         },
         "gemini": {
           "name": "Gemini API",
           "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent",
-          "total_nodes": 25,
+          "total_nodes": 14,
           "tested": 0,
-          "skipped": 25,
+          "skipped": 14,
           "ok": 0,
           "avg_ms": null,
           "region_ok": 0,
@@ -855,27 +694,27 @@ window.__VPN_SUMMARY__ = {
       }
     },
     "published_nodes": {
-      "normal": 151,
-      "bwl": 25,
-      "all": 176
+      "normal": 112,
+      "bwl": 14,
+      "all": 126
     },
     "gemini_cache": {
       "enabled": true,
       "entries": 0,
       "fresh": 0,
       "ttl_hours": 72.0,
-      "eligible_unique": 153,
+      "eligible_unique": 115,
       "cache_hits": 0,
       "live_scheduled": 40,
-      "not_scheduled": 113,
-      "propagated_nodes": 3,
+      "not_scheduled": 75,
+      "propagated_nodes": 22,
       "saved_entries": 0
     },
     "gemini_api_health": {
-      "requests": 13,
+      "requests": 9,
       "region_ok": 0,
       "region_blocked": 0,
-      "faults": 13,
+      "faults": 9,
       "quota_errors": 0,
       "network_errors": 0,
       "disabled": true,
@@ -884,29 +723,29 @@ window.__VPN_SUMMARY__ = {
       "quota_limit": 5,
       "final_interval_seconds": 6.2,
       "status_counts": {
-        "401": 11,
-        "403": 2
+        "401": 8,
+        "403": 1
       },
       "api_status_counts": {
-        "UNAUTHENTICATED": 11
+        "UNAUTHENTICATED": 8
       },
       "top_errors": [
         {
           "error": "api_error:The bound service account is deleted or disabled. The service account bound to the API key must be active.",
-          "count": 11
+          "count": 8
         },
         {
           "error": "invalid_gemini_api_response",
-          "count": 2
+          "count": 1
         }
       ]
     },
     "gemini_web_health": {
-      "requests": 225,
-      "app_served": 157,
+      "requests": 192,
+      "app_served": 135,
       "blocked": 0,
-      "refused": 50,
-      "unreachable": 18,
+      "refused": 34,
+      "unreachable": 23,
       "refused_statuses": [
         302,
         401,
@@ -917,16 +756,17 @@ window.__VPN_SUMMARY__ = {
       "url": "https://gemini.google.com/app?hl=en",
       "max_body_bytes": 150000,
       "status_counts": {
-        "0": 18,
-        "200": 157,
-        "302": 37,
-        "403": 3,
-        "429": 10
+        "0": 21,
+        "200": 137,
+        "302": 28,
+        "403": 2,
+        "429": 4
       },
       "body_sizes": {
-        "<1000": 55,
-        "<10000": 13,
-        ">=150000": 157
+        "<1000": 49,
+        "<10000": 6,
+        "<150000": 1,
+        ">=150000": 136
       },
       "markers": {}
     }
@@ -936,90 +776,85 @@ window.__VPN_SUMMARY__ = {
     "across_modes": false,
     "normal": {
       "mode": "normal",
-      "before": 214,
-      "after": 151,
-      "dropped": 63,
-      "unique_exit_ips": 151,
+      "before": 186,
+      "after": 112,
+      "dropped": 74,
+      "unique_exit_ips": 112,
       "top_locations_after": {
-        "DE:FRA": 14,
-        "NL:AMS": 11,
-        "SG:SIN": 11,
-        "PL:WARS": 6,
+        "DE:FRA": 9,
+        "SG:SIN": 8,
+        "NL:AMS": 7,
         "SE:STO": 6,
-        "US:FLOW": 6,
-        "FI:HEL": 4,
-        "FR:PAR": 4,
-        "US:ATLA": 4,
-        "US:NEW": 4,
+        "FR:PAR": 5,
+        "JP:TYO": 4,
+        "US:LAX": 4,
         "US:SAN": 4,
         "BR:SAO": 3,
         "HK:FO": 3,
+        "IT:MIL": 3,
+        "US:CHI": 3,
+        "US:NEW": 3,
         "US:PHOE": 3,
-        "US:REST": 3,
         "US:WASH": 3,
-        "DE:FKS": 2,
-        "DE:LIM": 2,
-        "DE:NUE": 2,
-        "EE:TALL": 2
+        "FI:HEL": 2,
+        "NL:HAAR": 2,
+        "RO:BUCH": 2,
+        "US:ATLA": 2,
+        "US:BEAR": 2
       }
     },
     "bwl": {
       "mode": "bwl",
-      "before": 111,
-      "after": 25,
-      "dropped": 86,
-      "unique_exit_ips": 25,
+      "before": 68,
+      "after": 14,
+      "dropped": 54,
+      "unique_exit_ips": 14,
       "top_locations_after": {
-        "FI:HEL": 4,
-        "FR:PAR": 2,
         "NL:HAAR": 2,
-        "PL:WARS": 2,
-        "US:REST": 2,
-        "DE:FRA": 1,
-        "EE:TALL": 1,
-        "GB:LON": 1,
+        "ES:BARC": 1,
+        "FR:PAR": 1,
         "IN:BOM": 1,
         "NL:AMS": 1,
         "PL:GDAN": 1,
-        "TR:IST": 1,
+        "PL:WARS": 1,
         "US:CHAR": 1,
-        "US:DALL": 1,
+        "US:CHI": 1,
         "US:MINK": 1,
         "US:NEW": 1,
         "US:REDO": 1,
-        "ZA:CAPE": 1
+        "US:REST": 1
       }
     }
   },
   "xray_json": {
-    "all": 158,
-    "normal": 131,
-    "bwl": 26
+    "all": 106,
+    "normal": 90,
+    "bwl": 15
   },
   "gemini_nodes": {
     "enabled": true,
-    "normal": 119,
+    "normal": 83,
     "bwl": 0,
     "probe": "Gemini web page plus generateContent API",
     "criterion": "the app page loads without a region block and the API never refused the region",
-    "web_ok": 119,
+    "web_ok": 83,
     "api_verified": 0,
     "api_blocked": 0,
     "web_blocked": 0,
     "api_ok_but_web_refused": 0,
     "model": "gemini-3.5-flash",
     "key_configured": true,
-    "all": 119,
-    "eligible": 150,
-    "tested": 13,
+    "all": 83,
+    "eligible": 112,
+    "tested": 9,
     "cached": 0,
-    "live_tested": 13,
-    "published_normal": 151,
+    "live_tested": 9,
+    "published_normal": 112,
     "health": {
-      "requests": 13,
+      "requests": 9,
       "region_ok": 0,
       "region_blocked": 0,
-      "faults": 13,
+      "faults": 9,
       "quota_errors": 0,
       "network_errors": 0,
       "disabled": true,
@@ -1028,56 +863,56 @@ window.__VPN_SUMMARY__ = {
       "quota_limit": 5,
       "final_interval_seconds": 6.2,
       "status_counts": {
-        "401": 11,
-        "403": 2
+        "401": 8,
+        "403": 1
       },
       "api_status_counts": {
-        "UNAUTHENTICATED": 11
+        "UNAUTHENTICATED": 8
       },
       "top_errors": [
         {
           "error": "api_error:The bound service account is deleted or disabled. The service account bound to the API key must be active.",
-          "count": 11
+          "count": 8
         },
         {
           "error": "invalid_gemini_api_response",
-          "count": 2
+          "count": 1
         }
       ]
     }
   },
   "gemini_wiring": {
     "ok": true,
-    "verified_nodes": 119,
+    "verified_nodes": 83,
     "domains": 43,
     "problems": []
   },
   "timings": {
-    "total_seconds": 677.4,
+    "total_seconds": 540.2,
     "phases": [
       {
         "name": "fetch-sources",
-        "seconds": 3.4
+        "seconds": 2.4
       },
       {
         "name": "parse-links",
-        "seconds": 5.5
+        "seconds": 8.5
       },
       {
         "name": "resolve+geoip",
-        "seconds": 11.1
+        "seconds": 21.3
       },
       {
         "name": "tcp-check",
-        "seconds": 8.8
+        "seconds": 23.2
       },
       {
         "name": "exit-probe",
-        "seconds": 503.8
+        "seconds": 379.5
       },
       {
         "name": "service-probe",
-        "seconds": 139.6
+        "seconds": 100.4
       },
       {
         "name": "filter+dedupe",
@@ -1085,25 +920,25 @@ window.__VPN_SUMMARY__ = {
       },
       {
         "name": "write-outputs",
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "name": "validate",
-        "seconds": 5.0
+        "seconds": 4.8
       }
     ],
     "slowest": [
       {
         "name": "exit-probe",
-        "seconds": 503.8
+        "seconds": 379.5
       },
       {
         "name": "service-probe",
-        "seconds": 139.6
+        "seconds": 100.4
       },
       {
-        "name": "resolve+geoip",
-        "seconds": 11.1
+        "name": "tcp-check",
+        "seconds": 23.2
       }
     ]
   },

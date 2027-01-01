@@ -2,8 +2,8 @@
 # profile-update-interval: 1
 # subscription-userinfo: upload=0; download=0; total=0
 # profile-web-page-url: https://uiran23.github.io/free-vpn-subscriptions/
-# Обновлено: 2027-01-01 08:12 UTC
-# Серверов: 108
+# Обновлено: 2027-01-01 10:13 UTC
+# Серверов: 131
 
 mixed-port: 7890
 allow-lan: false
@@ -13,20 +13,26 @@ ipv6: false
 
 proxies:
   - name: "★ 🇺🇸 США 1"
+    type: hysteria2
+    server: "179.254.94.184"
+    port: 8443
+    password: "0b396097d052915ef304b40d2bda6a2d"
+    skip-cert-verify: true
+  - name: "🇺🇸 США 2"
     type: vless
-    server: "173.232.201.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "38.145.220.193"
+    port: 443
+    uuid: "07a4351f-f5c8-4739-b70a-f76c08c9c9a0"
     udp: true
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "★ 🇺🇸 США 2"
+      public-key: "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY"
+      short-id: "446efed1ff571486"
+  - name: "★ 🇺🇸 США 3"
     type: vless
     server: "45.86.50.16"
     port: 52014
@@ -37,20 +43,6 @@ proxies:
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
     client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "★ 🇺🇸 США 3"
-    type: vless
-    server: "173.232.201.25"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "firefox"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
@@ -68,26 +60,21 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇺🇸 США 5"
-    type: vless
-    server: "38.145.220.193"
-    port: 443
-    uuid: "07a4351f-f5c8-4739-b70a-f76c08c9c9a0"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY"
-      short-id: "446efed1ff571486"
+  - name: "★ 🇺🇸 США 5"
+    type: hysteria2
+    server: "23.82.99.162"
+    port: 2443
+    password: "b652305a-0c63-4527-8cb3-0ea582076124"
+    sni: "dal3.freeguard.org"
   - name: "★ 🇺🇸 США 6"
     type: hysteria2
-    server: "179.254.94.184"
-    port: 8443
-    password: "0b396097d052915ef304b40d2bda6a2d"
+    server: "3xui.666014.xyz"
+    port: 36425
+    password: "93c87369a80549688a81353b555b9ff4"
+    sni: "www.bing.com"
     skip-cert-verify: true
+    obfs: "salamander"
+    obfs-password: "6j0tzf28qlqyat5g"
   - name: "★ 🇺🇸 США 7"
     type: hysteria2
     server: "dc03.666014.xyz"
@@ -98,23 +85,22 @@ proxies:
     obfs: "salamander"
     obfs-password: "cayb7subbmjy8t7k"
   - name: "★ 🇺🇸 США 8"
-    type: hysteria2
-    server: "23.82.99.162"
-    port: 2443
-    password: "b652305a-0c63-4527-8cb3-0ea582076124"
-    sni: "dal3.freeguard.org"
-  - name: "★ 🇺🇸 США 9"
-    type: hysteria2
-    server: "3xui.666014.xyz"
-    port: 36425
-    password: "93c87369a80549688a81353b555b9ff4"
-    sni: "www.bing.com"
-    skip-cert-verify: true
-    obfs: "salamander"
-    obfs-password: "6j0tzf28qlqyat5g"
-  - name: "🇺🇸 США 10"
     type: vless
-    server: "67.220.73.139"
+    server: "173.232.201.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇺🇸 США 9"
+    type: vless
+    server: "173.232.201.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -126,16 +112,27 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "★ 🇺🇸 США 11"
+  - name: "★ 🇺🇸 США 10"
     type: hysteria2
     server: "16.216.65.131"
     port: 8443
     password: "2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6"
     sni: "off"
     skip-cert-verify: true
+  - name: "🇺🇸 США 11"
+    type: vless
+    server: "23.27.245.207"
+    port: 443
+    uuid: "82f959c3-f99f-4357-ab2b-f779e14e6676"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "23.27.245.207.sslip.io"
+    client-fingerprint: "chrome"
   - name: "★ 🇺🇸 США 12"
     type: vless
-    server: "68.67.199.241"
+    server: "157.254.251.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -143,19 +140,103 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "random"
+    client-fingerprint: "firefox"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   - name: "★ 🇺🇸 США 13"
+    type: vless
+    server: "grimness-backlogs.cdn-content.com"
+    port: 443
+    uuid: "0097844e-b939-4d50-93f3-591debdceb55"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "grimness-backlogs.cdn-content.com"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "grimness-backlogs.cdn-content.com"
+  - name: "★ 🇺🇸 США 14"
+    type: vless
+    server: "157.254.251.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇺🇸 США 15"
     type: hysteria2
     server: "209.50.228.248"
     port: 2443
     password: "b652305a-0c63-4527-8cb3-0ea582076124"
     sni: "ma2.freeguard.org"
-  - name: "★ 🇺🇸 США 14"
+  - name: "★ 🇺🇸 США 16"
     type: vless
-    server: "68.67.199.79"
+    server: "68.67.199.160"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇺🇸 США 17"
+    type: vless
+    server: "68.67.199.106"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇺🇸 США 18"
+    type: vless
+    server: "68.67.199.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇺🇸 США 19"
+    type: vless
+    server: "adheres-scruple.quick-cdn.net"
+    port: 443
+    uuid: "0259b0b9-c954-4de2-988e-a5877b2cd6e5"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "adheres-scruple.quick-cdn.net"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "adheres-scruple.quick-cdn.net"
+  - name: "🇺🇸 США 20"
+    type: vless
+    server: "leviko-us6857.shopingggg.ir"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -167,14 +248,21 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇯🇵 Япония 1"
-    type: hysteria2
-    server: "129.225.181.46"
-    port: 8443
-    password: "oracle_hy2_pass_2026"
-    sni: "129.225.181.46%25252cjp"
-    skip-cert-verify: true
-  - name: "★ 🇺🇸 США 15"
+  - name: "★ 🇺🇸 США 21"
+    type: vless
+    server: "leviko-us1023.shopingggg.ir"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇺🇸 США 22"
     type: vless
     server: "45.144.112.55"
     port: 443
@@ -188,35 +276,48 @@ proxies:
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "★ 🇺🇸 США 16"
-    type: vless
-    server: "anecdotal-part.video-streams.org"
-    port: 443
-    uuid: "5f8a578b-f5c0-46aa-b580-36c6ee616978"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "anecdotal-part.video-streams.org"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "anecdotal-part.video-streams.org"
-  - name: "★ 🇯🇵 Япония 2"
+  - name: "★ 🇯🇵 Япония 1"
     type: hysteria2
     server: "8.211.175.236"
     port: 8443
     password: "u63SxILNwtrQZ7Y1ZrFaZfsA"
     sni: "8.211.175.236,jp"
     skip-cert-verify: true
-  - name: "★ 🇳🇱 Нидерланды 1"
+  - name: "🇯🇵 Япония 2"
     type: hysteria2
-    server: "147.45.149.88"
+    server: "129.225.181.46"
     port: 8443
-    password: "NL2026hy"
-    sni: "nl.nobelchat.ru"
-    obfs: "salamander"
-    obfs-password: "SalamanderNL2026"
+    password: "oracle_hy2_pass_2026"
+    sni: "off,jp"
+    skip-cert-verify: true
+  - name: "★ 🇰🇷 Корея 1"
+    type: vless
+    server: "158.247.197.93"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇰🇷 Корея 2"
+    type: vless
+    server: "158.247.239.153"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "★ 🇬🇧 Великобритания 1"
     type: vless
     server: "87.82.61.124"
@@ -231,9 +332,51 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇰🇷 Корея 3"
+    type: hysteria2
+    server: "152.69.231.175"
+    port: 50160
+    password: "1beb216e3f60aea9555dae60d219a5ca"
+    sni: "off"
+    skip-cert-verify: true
+  - name: "★ 🇰🇷 Корея 4"
+    type: vless
+    server: "158.247.233.85"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇰🇷 Корея 5"
+    type: vless
+    server: "158.247.218.240"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇰🇷 Корея 6"
+    type: hysteria2
+    server: "132.226.226.189"
+    port: 50160
+    password: "1671a252e2a97dc2bda4e515475931da"
+    sni: "maps.google.com"
+    skip-cert-verify: true
   - name: "★ 🇬🇧 Великобритания 2"
     type: vless
-    server: "87.82.61.61"
+    server: "leviko-gb5946.shopingggg.ir"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -241,120 +384,25 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "★ 🇳🇱 Нидерланды 2"
-    type: vless
-    server: "95.155.131.160"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "★ 🇳🇱 Нидерланды 3"
+  - name: "★ 🇳🇱 Нидерланды 1"
     type: hysteria2
     server: "promo.betust.net"
     port: 443
     password: "d4ca9415f0eac7897472e1e5b86d2e96"
     sni: "promo.betust.net"
     skip-cert-verify: true
-  - name: "★ 🇳🇱 Нидерланды 4"
+  - name: "★ 🇳🇱 Нидерланды 2"
     type: hysteria2
     server: "171.22.183.158"
     port: 42848
     password: "04920673-035c-410d-94e4-5b1469d3fb6f"
     sni: "maps.google.com"
     skip-cert-verify: true
-  - name: "★ 🇳🇱 Нидерланды 5"
-    type: vless
-    server: "95.155.131.115"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "★ 🇳🇱 Нидерланды 6"
-    type: vless
-    server: "95.155.131.169"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "★ 🇩🇪 Германия 1"
-    type: vless
-    server: "216.106.187.170"
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    udp: true
-    network: "tcp"
-    tls: true
-    servername: "kuruish.org"
-    client-fingerprint: "chrome"
-    skip-cert-verify: true
-  - name: "★ 🇩🇪 Германия 2"
-    type: vless
-    server: "64.204.147.52"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "★ 🇩🇪 Германия 3"
-    type: vless
-    server: "151.242.31.106"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇫🇷 Франция 1"
-    type: vless
-    server: "9.247.23.209"
-    port: 443
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "mother-earth.fyi"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-      short-id: ""
-  - name: "🇳🇱 Нидерланды 7"
+  - name: "🇳🇱 Нидерланды 3"
     type: vless
     server: "51.158.206.26"
     port: 23576
@@ -368,37 +416,278 @@ proxies:
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
-  - name: "★ 🇰🇷 Корея 1"
+  - name: "🇳🇱 Нидерланды 4"
+    type: vless
+    server: "nl.hoaryhedgehog.link"
+    port: 443
+    uuid: "0c0217ce-ec17-4876-8e96-3c32c36849fb"
+    udp: true
+    network: "tcp"
+    tls: true
+    servername: "nl.hoaryhedgehog.link"
+    client-fingerprint: "firefox"
+  - name: "🇺🇸 США 23"
+    type: vless
+    server: "167.148.88.187"
+    port: 2087
+    uuid: "99c20047-7bd2-46ad-9fc3-d357a88372ab"
+    udp: true
+    network: "tcp"
+    tls: true
+    servername: "panelpasar.fxfast.site"
+    client-fingerprint: "firefox"
+  - name: "★ 🇲🇩 Молдова 1"
+    type: vless
+    server: "158.173.196.80"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇫🇷 Франция 1"
+    type: vless
+    server: "9.247.23.209"
+    port: 443
+    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "mother-earth.fyi"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+  - name: "★ 🇩🇪 Германия 1"
+    type: vless
+    server: "64.204.147.52"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇱🇺 Люксембург 1"
+    type: vless
+    server: "158.173.198.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇲🇩 Молдова 2"
+    type: vless
+    server: "158.173.196.71"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇫🇷 Франция 2"
+    type: vless
+    server: "leviko-fr5739.shopingggg.ir"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇱🇺 Люксембург 2"
+    type: vless
+    server: "158.173.198.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇳🇱 Нидерланды 5"
+    type: vless
+    server: "95.155.131.160"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇪🇪 Эстония 1"
+    type: vless
+    server: "158.173.197.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇮🇸 IS 1"
+    type: vless
+    server: "158.173.199.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇳🇱 Нидерланды 6"
+    type: vless
+    server: "164.37.224.51"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    network: "tcp"
+    tls: true
+    servername: "5d0319t.nl7.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
+      short-id: "361d0dd59c70516f"
+  - name: "★ 🇮🇸 IS 2"
+    type: vless
+    server: "158.173.199.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇫🇷 Франция 3"
+    type: vless
+    server: "leviko-fr2477.shopingggg.ir"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇫🇷 Франция 4"
+    type: vless
+    server: "leviko-fr2744.shopingggg.ir"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇭🇰 Гонконг 1"
     type: hysteria2
-    server: "152.69.231.175"
-    port: 50160
-    password: "1beb216e3f60aea9555dae60d219a5ca"
-    sni: "off"
+    server: "3de2432e-tmm5c0-tonrqx-1khwf.hk3.hyhuawei.com"
+    port: 443
+    password: "92bd8c68-6434-11ee-b644-f23c91cfbbc9"
+    sni: "3de2432e-tmm5c0-tonrqx-1khwf.hk3.hyhuawei.com"
     skip-cert-verify: true
-  - name: "★ 🇰🇷 Корея 2"
+  - name: "★ 🇪🇪 Эстония 2"
+    type: vless
+    server: "158.173.197.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇩🇪 Германия 2"
+    type: vless
+    server: "31.172.71.141"
+    port: 443
+    uuid: "e9a26cdb-9557-4575-971b-49ce16f905ac"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "anytype.io"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
+      short-id: "eb3f70d5c2adb308"
+  - name: "🇫🇷 Франция 5"
+    type: vless
+    server: "leviko-fr4609.shopingggg.ir"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇭🇰 Гонконг 2"
     type: hysteria2
-    server: "132.226.226.189"
-    port: 50160
-    password: "1671a252e2a97dc2bda4e515475931da"
-    sni: "www.bing.com%2ckr"
+    server: "192.253.229.199"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "maps.google.com"
     skip-cert-verify: true
-  - name: "★ 🇳🇱 Нидерланды 8"
-    type: hysteria2
-    server: "hysteria.udpgw.com"
-    port: 8443
-    password: "HowdyHysteria2023w0W"
-    sni: "sni-here.com"
-    skip-cert-verify: true
-    obfs: "salamander"
-    obfs-password: "HysteriaHowdy"
-  - name: "🇫🇷 Франция 2"
-    type: hysteria2
-    server: "62.210.124.146"
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
-    skip-cert-verify: true
-  - name: "★ 🇩🇪 Германия 4"
+  - name: "🇩🇪 Германия 3"
     type: vless
     server: "79.127.141.110"
     port: 52014
@@ -412,15 +701,9 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "★ 🇭🇰 Гонконг 1"
-    type: hysteria2
-    server: "31.57.248.176"
-    port: 50160
-    password: "b0917015b656b3dd2286b5633af0c5c1"
-    skip-cert-verify: true
-  - name: "★ 🇫🇷 Франция 3"
+  - name: "★ 🇫🇷 Франция 6"
     type: vless
-    server: "38.109.228.189"
+    server: "162.19.28.118"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -428,10 +711,46 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇹🇼 Тайвань 1"
+    type: hysteria2
+    server: "160.187.100.109"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "127.0.0.1"
+    skip-cert-verify: true
+  - name: "★ 🇭🇰 Гонконг 3"
+    type: hysteria2
+    server: "202.146.222.29"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%259f%25c2%2587%25c3%25b0%25c2%259f%25c2%2587"
+    skip-cert-verify: true
+  - name: "★ 🇩🇪 Германия 4"
+    type: hysteria2
+    server: "31.76.27.151"
+    port: 48295
+    password: "5wnfo81jw35128k0"
+    sni: "31.76.27.151"
+    obfs: "salamander"
+    obfs-password: "141bykif4148rtll"
+  - name: "★ 🇭🇰 Гонконг 4"
+    type: hysteria2
+    server: "202.146.222.89"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "https%253a%252f%252ft.me%252fclashv8%255cu0001f1e8%255cu0001f1f3"
+    skip-cert-verify: true
+  - name: "★ 🇫🇷 Франция 7"
+    type: hysteria2
+    server: "62.210.7.139"
+    port: 60111
+    password: "github.com/Alvin9999-newpac/fanqiang"
+    sni: "css.rbxcdn.com"
+    skip-cert-verify: true
   - name: "★ 🇵🇱 Польша 1"
     type: vless
     server: "82.22.40.107"
@@ -446,75 +765,27 @@ proxies:
     reality-opts:
       public-key: "HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM"
       short-id: "db6c5ea1b87e1f59"
-  - name: "★ 🇭🇰 Гонконг 2"
+  - name: "★ 🇳🇱 Нидерланды 7"
     type: hysteria2
-    server: "202.146.222.29"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%259f%25c2%2587%25c3%25b0%25c2%259f%25c2%2587"
-    skip-cert-verify: true
-  - name: "★ 🇭🇰 Гонконг 3"
-    type: hysteria2
-    server: "202.146.222.89"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "https%253a%252f%252ft.me%252fclashv8%255cu0001f1e8%255cu0001f1f3"
-    skip-cert-verify: true
-  - name: "★ 🇩🇪 Германия 5"
-    type: hysteria2
-    server: "195.128.101.253"
-    port: 2443
-    password: "b652305a-0c63-4527-8cb3-0ea582076124"
-    sni: "ka2.freeguard.org"
-  - name: "★ 🇦🇹 Австрия 1"
-    type: vless
-    server: "82.110.60.79"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇩🇪 Германия 6"
-    type: vless
-    server: "31.172.71.141"
-    port: 443
-    uuid: "e9a26cdb-9557-4575-971b-49ce16f905ac"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "anytype.io"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
-      short-id: "eb3f70d5c2adb308"
-  - name: "★ 🇩🇪 Германия 7"
-    type: hysteria2
-    server: "31.76.27.151"
-    port: 48295
-    password: "5wnfo81jw35128k0"
-    sni: "31.76.27.151"
+    server: "147.45.149.88"
+    port: 8443
+    password: "NL2026hy"
+    sni: "nl.nobelchat.ru"
     obfs: "salamander"
-    obfs-password: "141bykif4148rtll"
-  - name: "★ 🇮🇩 Индонезия 1"
-    type: hysteria2
-    server: "172.235.244.154"
-    port: 2443
-    password: "b652305a-0c63-4527-8cb3-0ea582076124"
-    sni: "ja.freeguard.org"
-  - name: "★ 🇹🇼 Тайвань 1"
-    type: hysteria2
-    server: "vpn-tw-002.fastervpn.world"
+    obfs-password: "SalamanderNL2026"
+  - name: "★ 🇩🇪 Германия 5"
+    type: vless
+    server: "82.41.188.158"
     port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "t.me"
-    skip-cert-verify: true
+    uuid: "0381455c-bfd2-44f0-8537-127e168a04a1"
+    udp: true
+    network: "tcp"
+    tls: true
+    servername: "f3b21at.de23.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU"
+      short-id: "08485ad122fafbd5"
   - name: "★ 🇮🇹 Италия 1"
     type: vless
     server: "202.50.253.133"
@@ -529,9 +800,58 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "★ 🇸🇬 Сингапур 1"
+  - name: "★ 🇭🇰 Гонконг 5"
+    type: hysteria2
+    server: "202.146.222.54"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "vpn-hk-004.fastervpn.world"
+    skip-cert-verify: true
+  - name: "★ 🇩🇪 Германия 6"
+    type: hysteria2
+    server: "179.61.138.145"
+    port: 36264
+    password: "VpnjeY"
+    sni: "de2.jey.cc.cd"
+    skip-cert-verify: true
+    obfs: "salamander"
+    obfs-password: "Telegram@vpnjey"
+  - name: "🇩🇪 Германия 7"
+    type: hysteria2
+    server: "195.128.101.253"
+    port: 2443
+    password: "b652305a-0c63-4527-8cb3-0ea582076124"
+    sni: "ka2.freeguard.org"
+  - name: "★ 🇫🇷 Франция 8"
+    type: hysteria2
+    server: "62.210.124.146"
+    port: 22000
+    password: "dongtaiwang.com"
+    sni: "www.microsoft.com"
+    skip-cert-verify: true
+  - name: "★ 🇭🇰 Гонконг 6"
+    type: hysteria2
+    server: "31.57.248.176"
+    port: 50160
+    password: "b0917015b656b3dd2286b5633af0c5c1"
+    skip-cert-verify: true
+  - name: "🇸🇬 Сингапур 1"
     type: vless
-    server: "178.83.114.88"
+    server: "18.136.202.250"
+    port: 443
+    uuid: "627d2f8b-732f-4089-9288-9eb48b9d3a39"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "jWtytRxB31Gi9JFRAOqEfspHv-wcVnDRWQzbAViSi2c"
+      short-id: "183dc5f4be0abfb8"
+  - name: "★ 🇧🇷 Бразилия 1"
+    type: vless
+    server: "151.245.115.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -543,6 +863,141 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇧🇷 Бразилия 2"
+    type: vless
+    server: "151.244.213.52"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇧🇷 Бразилия 3"
+    type: vless
+    server: "151.244.213.34"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇧🇷 Бразилия 4"
+    type: vless
+    server: "151.244.213.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇧🇷 Бразилия 5"
+    type: vless
+    server: "151.244.213.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇧🇷 Бразилия 6"
+    type: vless
+    server: "151.244.213.61"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇧🇷 Бразилия 7"
+    type: vless
+    server: "151.244.213.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇧🇷 Бразилия 8"
+    type: vless
+    server: "151.244.213.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇸🇪 Швеция 1"
+    type: vless
+    server: "sw3.abyssguard.online"
+    port: 8443
+    uuid: "f4826dca-0f6a-4441-9a04-ec25b016eab5"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "sw3.abyssguard.online"
+    client-fingerprint: "qq"
+  - name: "★ 🇸🇬 Сингапур 2"
+    type: vless
+    server: "46.250.231.137"
+    port: 443
+    uuid: "34e9c1d1-46ff-4561-bb56-4eafa8d3f195"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "nR5wnQRneBv-NV-NlHhbpbHFdn6JMMQvRXHJLoHk0DE"
+      short-id: "d073dd2e8fded097"
+  - name: "★ 🇸🇬 Сингапур 3"
+    type: hysteria2
+    server: "168.138.161.153"
+    port: 16435
+    password: "dca14e9f-0501-4b65-b740-b801c09fd80c"
+    sni: "zaobasg.890718.xyz"
+  - name: "★ 🇮🇩 Индонезия 1"
+    type: hysteria2
+    server: "172.235.244.154"
+    port: 2443
+    password: "b652305a-0c63-4527-8cb3-0ea582076124"
+    sni: "ja.freeguard.org"
   - name: "★ 🇩🇪 Германия 8"
     type: vless
     server: "63.180.94.47"
@@ -555,119 +1010,6 @@ proxies:
     client-fingerprint: "chrome"
     ws-opts:
       path: "/Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8"
-  - name: "★ 🇭🇰 Гонконг 4"
-    type: hysteria2
-    server: "202.146.222.54"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "vpn-hk-004.fastervpn.world"
-    skip-cert-verify: true
-  - name: "★ 🇳🇱 Нидерланды 9"
-    type: hysteria2
-    server: "130.78.30.86"
-    port: 8445
-    password: "fuONZkOyTqFgecj0pfrlpP12"
-    sni: "app.cdninkerov.ru"
-  - name: "🇪🇸 Испания 1"
-    type: vless
-    server: "46.28.71.247"
-    port: 443
-    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
-      short-id: "0dfc23fe80778c00"
-  - name: "★ 🇩🇪 Германия 9"
-    type: hysteria2
-    server: "179.61.138.145"
-    port: 36264
-    password: "VpnjeY"
-    sni: "de2.jey.cc.cd"
-    skip-cert-verify: true
-    obfs: "salamander"
-    obfs-password: "Telegram@vpnjey"
-  - name: "🇵🇱 Польша 2"
-    type: vless
-    server: "151.115.96.26"
-    port: 7252
-    uuid: "859b7d71-a9fc-4234-8e03-42eb876a170a"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "odiome.biz"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM"
-      short-id: "8c01e365"
-  - name: "★ 🇩🇪 Германия 10"
-    type: vless
-    server: "82.41.188.158"
-    port: 443
-    uuid: "0381455c-bfd2-44f0-8537-127e168a04a1"
-    udp: true
-    network: "tcp"
-    tls: true
-    servername: "f3b21at.de23.hopnode.icu"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU"
-      short-id: "08485ad122fafbd5"
-  - name: "★ 🇸🇬 Сингапур 2"
-    type: hysteria2
-    server: "138.2.73.238"
-    port: 50160
-    password: "f87376e17da040ed04c9665ce8972930"
-    sni: "138.2.73.238"
-    skip-cert-verify: true
-  - name: "★ 🇫🇮 Финляндия 1"
-    type: hysteria2
-    server: "152.234.218.131"
-    port: 24446
-    password: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
-    sni: "zerovpnn.duckdns.org"
-  - name: "★ 🇫🇮 Финляндия 2"
-    type: vless
-    server: "sw3.abyssguard.online"
-    port: 8443
-    uuid: "f4826dca-0f6a-4441-9a04-ec25b016eab5"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "sw3.abyssguard.online"
-    client-fingerprint: "qq"
-  - name: "🇸🇪 Швеция 1"
-    type: vless
-    server: "13.63.224.148"
-    port: 443
-    uuid: "39934ef3-de9f-479f-870e-17a5bb1d6080"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "aws20-a6b4.ir-learn.com"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf"
-  - name: "★ 🇵🇱 Польша 3"
-    type: vless
-    server: "177.202.71.170"
-    port: 443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "plcdn-a1.msemse.ru"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA"
-      short-id: "58b281371fb21d07"
   - name: "🇬🇷 GR 1"
     type: vless
     server: "85.90.197.220"
@@ -682,26 +1024,25 @@ proxies:
     reality-opts:
       public-key: "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4"
       short-id: "94acb54627612d43"
-  - name: "★ 🇩🇪 Германия 11"
-    type: vless
-    server: "82.39.171.12"
-    port: 443
-    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "yahoo.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
-      short-id: "c39cc7310a"
-  - name: "★ 🇸🇬 Сингапур 3"
+  - name: "★ 🇫🇮 Финляндия 1"
     type: hysteria2
-    server: "168.138.161.153"
-    port: 16435
-    password: "dca14e9f-0501-4b65-b740-b801c09fd80c"
-    sni: "zaobasg.890718.xyz"
+    server: "152.234.218.131"
+    port: 24446
+    password: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
+    sni: "zerovpnn.duckdns.org"
+  - name: "★ 🇸🇬 Сингапур 4"
+    type: hysteria2
+    server: "138.2.73.238"
+    port: 50160
+    password: "f87376e17da040ed04c9665ce8972930"
+    skip-cert-verify: true
+  - name: "★ 🇭🇰 Гонконг 7"
+    type: hysteria2
+    server: "149.104.3.16"
+    port: 43474
+    password: "vhujj2s8lhdqi0i5"
+    obfs: "salamander"
+    obfs-password: "sk5qeik477no18ep"
   - name: "★ 🇧🇬 Болгария 1"
     type: vless
     server: "195.123.226.21"
@@ -716,6 +1057,60 @@ proxies:
     reality-opts:
       public-key: "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo"
       short-id: "77bb0d07bddbc832"
+  - name: "★ 🇩🇪 Германия 9"
+    type: vless
+    server: "82.39.171.12"
+    port: 443
+    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "yahoo.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
+      short-id: "c39cc7310a"
+  - name: "🇪🇸 Испания 1"
+    type: vless
+    server: "46.28.71.247"
+    port: 443
+    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
+      short-id: "0dfc23fe80778c00"
+  - name: "★ 🇳🇱 Нидерланды 8"
+    type: vless
+    server: "95.155.131.169"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇮🇪 Ирландия 1"
+    type: vless
+    server: "63.33.112.153"
+    port: 443
+    uuid: "3ef6bee2-dfba-4f2f-8248-885178ac17e4"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "aws95-03d6.ir-learn.com"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv"
   - name: "★ 🇸🇦 SA 1"
     type: vless
     server: "81.208.170.142"
@@ -731,7 +1126,62 @@ proxies:
       short-id: "775eb6408888248e"
     grpc-opts:
       grpc-service-name: ""
-  - name: "★ 🇩🇪 Германия 12"
+  - name: "★ 🇯🇵 Япония 3"
+    type: vless
+    server: "142.91.101.39"
+    port: 627
+    uuid: "6572b657-98ff-40af-81ad-41e82e4629d1"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"
+  - name: "★ 🇯🇵 Япония 4"
+    type: vless
+    server: "142.91.101.39"
+    port: 627
+    uuid: "6572b657-98ff-40af-81ad-41e82e4629d1"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/@Marisa_kristifp=chrome"
+      headers:
+        Host: "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"
+  - name: "🇳🇱 Нидерланды 9"
+    type: vless
+    server: "195.80.51.219"
+    port: 443
+    uuid: "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6"
+    udp: true
+    network: "tcp"
+    tls: true
+    servername: "195.80.51.219"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
+      short-id: "db04ce8bdb8900f1"
+  - name: "🇩🇪 Германия 10"
+    type: vless
+    server: "188.114.99.137"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "site.check-looks.space"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "site.check-looks.space"
+  - name: "🇩🇪 Германия 11"
     type: vless
     server: "104.21.46.87"
     port: 443
@@ -745,140 +1195,7 @@ proxies:
       path: "/Lunex"
       headers:
         Host: "lunex.zonexbest.xyz"
-  - name: "★ 🇫🇷 Франция 4"
-    type: hysteria2
-    server: "62.210.7.139"
-    port: 60111
-    password: "github.com/Alvin9999-newpac/fanqiang"
-    sni: "css.rbxcdn.com"
-    skip-cert-verify: true
-  - name: "★ 🇫🇮 Финляндия 3"
-    type: vless
-    server: "hl-api-05.please-ne-bante.site"
-    port: 443
-    uuid: "c6084f8c-9018-426c-b796-99cc01f5488b"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "hl-api-05.please-ne-bante.site"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/upload"
-      headers:
-        Host: "hl-api-05.please-ne-bante.site"
-  - name: "★ 🇳🇱 Нидерланды 10"
-    type: vless
-    server: "81.163.22.118"
-    port: 443
-    uuid: "aad8f18e-9ec8-42a7-8b9b-738b22ac9e18"
-    udp: true
-    network: "grpc"
-    tls: true
-    servername: "get.videostreamer.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So"
-      short-id: "cce3fa8e19a5df"
-    grpc-opts:
-      grpc-service-name: ""
-  - name: "★ 🇸🇬 Сингапур 4"
-    type: vless
-    server: "46.250.231.137"
-    port: 443
-    uuid: "34e9c1d1-46ff-4561-bb56-4eafa8d3f195"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "nR5wnQRneBv-NV-NlHhbpbHFdn6JMMQvRXHJLoHk0DE"
-      short-id: "d073dd2e8fded097"
-  - name: "★ 🇳🇱 Нидерланды 11"
-    type: vless
-    server: "164.37.224.51"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    udp: true
-    network: "tcp"
-    tls: true
-    servername: "5d0319t.nl7.h1clayd.click"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
-      short-id: "361d0dd59c70516f"
-  - name: "★ 🇳🇱 Нидерланды 12"
-    type: vless
-    server: "48.102.167.68"
-    port: 443
-    uuid: "9f6cb107-93db-4b1a-baf8-8b557d9f0921"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.asus.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8"
-      short-id: "b79e34c67850ba15"
-  - name: "★ 🇫🇮 Финляндия 4"
-    type: vless
-    server: "45.131.41.209"
-    port: 443
-    uuid: "188f83ee-2c07-410e-b4fa-186cd4e85c19"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "park-notes.online"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE"
-      short-id: "468c24cd9125cb78"
-  - name: "★ 🇳🇱 Нидерланды 13"
-    type: vless
-    server: "11a3aet.al1.safetunn.shop"
-    port: 443
-    uuid: "3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "11a3aet.al1.safetunn.shop"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI"
-      short-id: "8a554f2a5bffb13f"
-  - name: "★ 🇺🇸 США 17"
-    type: vless
-    server: "180.131.145.30"
-    port: 443
-    uuid: "53bda1a6-82d2-44e1-a1fe-47b9065e96bc"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "Pq9IZOCAjF_TuwdqVoGTr0pbZkCsMdhLoFb7P0PtjS4"
-      short-id: "1357c0a9ac12743a"
-  - name: "★ 🇸🇬 Сингапур 5"
-    type: vless
-    server: "146.235.18.14"
-    port: 47776
-    uuid: "7d4a8e01-a063-4745-a791-e24233a14a5d"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "yahoo.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM"
-      short-id: "d819a4be9016"
-  - name: "🇮🇪 Ирландия 1"
+  - name: "★ 🇮🇪 Ирландия 2"
     type: vless
     server: "34.255.236.200"
     port: 443
@@ -892,58 +1209,23 @@ proxies:
       path: "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu"
       headers:
         Host: "aws23-5f99.ir-learn.com"
-  - name: "★ 🇷🇴 Румыния 1"
+  - name: "★ 🇺🇸 США 24"
     type: vless
-    server: "hl-api-02.cloudpeak.hosting"
-    port: 443
-    uuid: "c6084f8c-9018-426c-b796-99cc01f5488b"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "hl-api-02.cloudpeak.hosting"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/upload"
-      headers:
-        Host: "hl-api-02.cloudpeak.hosting"
-  - name: "🇩🇪 Германия 13"
-    type: vless
-    server: "188.114.97.6"
-    port: 2083
-    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "site.check-looks.space"
-    client-fingerprint: "firefox"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "site.check-looks.space"
-  - name: "🇫🇮 Финляндия 5"
-    type: vless
-    server: "85.192.34.9"
-    port: 443
-    uuid: "1a1d0c59-47d3-45d8-8a25-f1d5db926019"
+    server: "leviko-us1306.shopingggg.ir"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "cur-hetz1.lunarcheck.com"
-    client-fingerprint: "edge"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4"
-      short-id: "abcd1234"
-  - name: "🇭🇰 Гонконг 5"
-    type: hysteria2
-    server: "192.253.229.199"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "maps.google.com"
-    skip-cert-verify: true
-  - name: "★ 🇵🇱 Польша 4"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇫🇮 Финляндия 2"
     type: vless
-    server: "cdn.dobrotogether.fun"
+    server: "91.215.42.128"
     port: 443
     uuid: "00000000-0000-0001-0000-000000000000"
     udp: true
@@ -955,67 +1237,91 @@ proxies:
       path: "/session-ws"
       headers:
         Host: "cdn.dobrotogether.fun"
-  - name: "🇫🇮 Финляндия 6"
+  - name: "🇺🇸 США 25"
     type: vless
-    server: "144.31.150.19"
+    server: "64.188.1.142"
     port: 443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    uuid: "63258e39-50e8-401c-948b-b8a59c646d2d"
     udp: true
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "fi-outgress.cdn.msemse.ru"
-    client-fingerprint: "chrome"
+    servername: "www.caltech.edu"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww"
-      short-id: "56cf3d9448b626bf"
-  - name: "★ 🇬🇧 Великобритания 3"
+      public-key: "OOXs7AeuYWLIN8cjcj2DKZpNkndVHo30FeEDPw6cmgY"
+      short-id: "6ba85179e30d4fc2"
+  - name: "🇯🇵 Япония 5"
     type: vless
-    server: "177.202.94.5"
+    server: "104.21.0.1"
     port: 443
-    uuid: "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6"
-    udp: true
-    network: "tcp"
-    tls: true
-    servername: "1.1.1.1"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
-      short-id: "db04ce8bdb8900f1"
-  - name: "★ 🇭🇰 Гонконг 6"
-    type: hysteria2
-    server: "149.104.3.16"
-    port: 43474
-    password: "vhujj2s8lhdqi0i5"
-    obfs: "salamander"
-    obfs-password: "sk5qeik477no18ep"
-  - name: "★ 🇮🇪 Ирландия 2"
-    type: vless
-    server: "63.33.112.153"
-    port: 443
-    uuid: "3ef6bee2-dfba-4f2f-8248-885178ac17e4"
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
     udp: true
     network: "ws"
     tls: true
-    servername: "aws95-03d6.ir-learn.com"
-    client-fingerprint: "chrome"
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "firefox"
     ws-opts:
-      path: "/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv"
-  - name: "🇺🇸 США БС 1"
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "🇹🇷 Турция 1"
     type: vless
-    server: "15.204.97.219"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    server: "tr01-a.importmsk.org"
+    port: 443
+    uuid: "f54a077f-c35e-4b13-91cd-89b1b21bce64"
     udp: true
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "fuck.rkn"
+    servername: "tr01.importmsk.org"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-  - name: "🇺🇸 США БС 2"
+      public-key: "vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI"
+      short-id: ""
+  - name: "★ 🇬🇧 Великобритания 3"
+    type: vless
+    server: "leviko-gb5039.shopingggg.ir"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇳🇱 Нидерланды 10"
+    type: vless
+    server: "95.155.131.115"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "★ 🇨🇭 Швейцария 1"
+    type: vless
+    server: "185.186.76.37"
+    port: 443
+    uuid: "ef52d135-09a8-4a4d-990b-c63a1df4dda1"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.googletagmanager.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "8-DLo66aDgcliFsdGULhe5QYOJf0cG6WpHvRF8i_h2E"
+      short-id: "fcea5dee"
+  - name: "🇺🇸 США БС 1"
     type: vless
     server: "38.145.220.193"
     port: 443
@@ -1029,7 +1335,7 @@ proxies:
     reality-opts:
       public-key: "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY"
       short-id: "446efed1ff571486"
-  - name: "🇺🇸 США БС 3"
+  - name: "🇺🇸 США БС 2"
     type: vless
     server: "108.181.14.35"
     port: 443
@@ -1042,6 +1348,20 @@ proxies:
     reality-opts:
       public-key: "grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg"
       short-id: "f31e089fd01a4285"
+  - name: "🇺🇸 США БС 3"
+    type: vless
+    server: "15.204.97.219"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fuck.rkn"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
   - name: "🇺🇸 США БС 4"
     type: vless
     server: "47.253.226.114"
@@ -1056,6 +1376,20 @@ proxies:
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
       short-id: ""
+  - name: "🇳🇱 Нидерланды БС 1"
+    type: vless
+    server: "51.158.206.26"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fuck.rkn"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
   - name: "🇫🇷 Франция БС 1"
     type: vless
     server: "83.243.86.189"
@@ -1069,20 +1403,6 @@ proxies:
     reality-opts:
       public-key: "jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk"
       short-id: "3d6eb45b18abfd6a"
-  - name: "🇳🇱 Нидерланды БС 1"
-    type: vless
-    server: "51.158.206.26"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fuck.rkn"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
   - name: "🇪🇸 Испания БС 1"
     type: vless
     server: "46.28.71.247"
@@ -1093,7 +1413,7 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.cloudflare.com"
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
       short-id: "0dfc23fe80778c00"
@@ -1111,38 +1431,73 @@ proxies:
     reality-opts:
       public-key: "tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4"
       short-id: "99b8d353e73e0b27"
-  - name: "🇫🇮 Финляндия БС 1"
+  - name: "🇩🇪 Германия БС 1"
     type: vless
-    server: "5.178.85.33"
-    port: 443
-    uuid: "17213fe7-767f-40ad-8012-71721994ecd3"
+    server: "178.248.232.105"
+    port: 55443
+    uuid: "6be6333c-476d-4eca-bc1b-50f17d80b7c6"
     udp: true
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "vk.mensnewspaper.ru"
-    client-fingerprint: "ios"
+    servername: "rutube.ru"
+    client-fingerprint: "qq"
+    reality-opts:
+      public-key: "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo"
+      short-id: "228c1a2e913d1f05"
+  - name: "🇮🇳 Индия БС 1"
+    type: vless
+    server: "178.212.35.198"
+    port: 443
+    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+    udp: true
+    network: "tcp"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
+      short-id: "6bdc8320"
+  - name: "🇫🇮 Финляндия БС 1"
+    type: vless
+    server: "cdn.dobrotogether.fun"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
+  - name: "🇵🇱 Польша БС 1"
+    type: vless
+    server: "cdn.playremote.stream"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
   - name: "🇳🇱 Нидерланды БС 3"
     type: vless
-    server: "81.163.22.118"
+    server: "195.80.51.219"
     port: 443
-    uuid: "aad8f18e-9ec8-42a7-8b9b-738b22ac9e18"
+    uuid: "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6"
     udp: true
-    network: "grpc"
+    network: "tcp"
     tls: true
-    servername: "get.videostreamer.ru"
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So"
-      short-id: "cce3fa8e19a5df"
-    grpc-opts:
-      grpc-service-name: ""
-  - name: "🇵🇱 Польша БС 1"
-    type: hysteria2
-    server: "arena-pl.lalibobi.online"
-    port: 443
-    password: "cba11bd8-5b5f-436b-a006-3df053b31a83"
-    sni: "arena-pl.lalibobi.online"
+      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
+      short-id: "db04ce8bdb8900f1"
   - name: "🇳🇱 Нидерланды БС 4"
     type: vless
     server: "81.163.22.118"
@@ -1158,103 +1513,71 @@ proxies:
       short-id: "cce3fa8e19a5df"
     grpc-opts:
       grpc-service-name: ""
-  - name: "🇩🇪 Германия БС 1"
+  - name: "🇳🇱 Нидерланды БС 5"
     type: vless
-    server: "178.248.232.105"
-    port: 55443
-    uuid: "6be6333c-476d-4eca-bc1b-50f17d80b7c6"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "rutube.ru"
-    client-fingerprint: "qq"
-    reality-opts:
-      public-key: "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo"
-      short-id: "228c1a2e913d1f05"
-  - name: "🇵🇱 Польша БС 2"
-    type: vless
-    server: "fsdfgdfgr3.whitenw.net"
-    port: 9443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "smotrim.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc"
-      short-id: "a72e90b4"
-  - name: "🇮🇳 Индия БС 1"
-    type: vless
-    server: "178.212.35.198"
+    server: "81.163.22.118"
     port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+    uuid: "aad8f18e-9ec8-42a7-8b9b-738b22ac9e18"
     udp: true
-    network: "tcp"
+    network: "grpc"
     tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
-      short-id: "6bdc8320"
-  - name: "🇫🇮 Финляндия БС 2"
-    type: vless
-    server: "85.192.34.9"
-    port: 443
-    uuid: "1a1d0c59-47d3-45d8-8a25-f1d5db926019"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "cur-hetz1.lunarcheck.com"
-    client-fingerprint: "safari"
-    reality-opts:
-      public-key: "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4"
-      short-id: "abcd1234"
-  - name: "🇫🇮 Финляндия БС 3"
-    type: vless
-    server: "cdn.playremote.stream"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "cdn.playremote.stream"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.playremote.stream"
-  - name: "🇫🇮 Финляндия БС 4"
-    type: vless
-    server: "cdn.dobrotogether.fun"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "cdn.dobrotogether.fun"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.dobrotogether.fun"
-  - name: "🇺🇸 США БС 5"
-    type: vless
-    server: "47.251.108.158"
-    port: 443
-    uuid: "975fc322-6e38-434b-a53c-d39fed49b9a9"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
+    servername: "get.videostreamer.ru"
     client-fingerprint: "ios"
     reality-opts:
-      public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
-      short-id: "896f52ba2cfca903"
+      public-key: "r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So"
+      short-id: "cce3fa8e19a5df"
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "🇳🇱 Нидерланды БС 6"
+    type: vless
+    server: "81.163.22.118"
+    port: 443
+    uuid: "aad8f18e-9ec8-42a7-8b9b-738b22ac9e18"
+    udp: true
+    network: "grpc"
+    tls: true
+    servername: "get.videostreamer.ru"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So"
+      short-id: "cce3fa8e19a5df"
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "🇵🇱 Польша БС 2"
+    type: hysteria2
+    server: "109.107.189.78"
+    port: 443
+    password: "cba11bd8-5b5f-436b-a006-3df053b31a83"
+    sni: "arena-pl.lalibobi.online"
+  - name: "🇳🇱 Нидерланды БС 7"
+    type: vless
+    server: "81.163.22.118"
+    port: 443
+    uuid: "aad8f18e-9ec8-42a7-8b9b-738b22ac9e18"
+    udp: true
+    network: "grpc"
+    tls: true
+    servername: "get.videostreamer.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So"
+      short-id: "cce3fa8e19a5df"
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "🇵🇱 Польша БС 3"
+    type: vless
+    server: "82.118.22.161"
+    port: 443
+    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
+      short-id: "fa3ea655619a3e78"
   - name: "🇷🇴 Румыния БС 1"
     type: vless
     server: "81.163.26.47"
@@ -1268,21 +1591,21 @@ proxies:
     ws-opts:
       path: "/entry/aleque/ro"
       headers:
-        Host: "ro.node.aleque-cdn.net"
-  - name: "🇵🇱 Польша БС 3"
+        Host: "81.163.26.47"
+  - name: "🇺🇸 США БС 5"
     type: vless
-    server: "82.118.22.161"
+    server: "47.251.108.158"
     port: 443
-    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
+    uuid: "975fc322-6e38-434b-a53c-d39fed49b9a9"
     udp: true
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "qq"
     reality-opts:
-      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
-      short-id: "fa3ea655619a3e78"
+      public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
+      short-id: "896f52ba2cfca903"
 
 proxy-groups:
   - name: "PROXY"
@@ -1294,113 +1617,136 @@ proxy-groups:
       - "⚪ Авто БС"
       - "🌍 Страны"
       - "★ 🇺🇸 США 1"
-      - "★ 🇺🇸 США 2"
+      - "🇺🇸 США 2"
       - "★ 🇺🇸 США 3"
       - "★ 🇺🇸 США 4"
-      - "🇺🇸 США 5"
+      - "★ 🇺🇸 США 5"
       - "★ 🇺🇸 США 6"
       - "★ 🇺🇸 США 7"
       - "★ 🇺🇸 США 8"
       - "★ 🇺🇸 США 9"
-      - "🇺🇸 США 10"
-      - "★ 🇺🇸 США 11"
+      - "★ 🇺🇸 США 10"
+      - "🇺🇸 США 11"
       - "★ 🇺🇸 США 12"
       - "★ 🇺🇸 США 13"
       - "★ 🇺🇸 США 14"
-      - "🇯🇵 Япония 1"
       - "★ 🇺🇸 США 15"
       - "★ 🇺🇸 США 16"
-      - "★ 🇯🇵 Япония 2"
-      - "★ 🇳🇱 Нидерланды 1"
-      - "★ 🇬🇧 Великобритания 1"
-      - "★ 🇬🇧 Великобритания 2"
-      - "★ 🇳🇱 Нидерланды 2"
-      - "★ 🇳🇱 Нидерланды 3"
-      - "★ 🇳🇱 Нидерланды 4"
-      - "★ 🇳🇱 Нидерланды 5"
-      - "★ 🇳🇱 Нидерланды 6"
-      - "★ 🇩🇪 Германия 1"
-      - "★ 🇩🇪 Германия 2"
-      - "★ 🇩🇪 Германия 3"
-      - "🇫🇷 Франция 1"
-      - "🇳🇱 Нидерланды 7"
+      - "★ 🇺🇸 США 17"
+      - "★ 🇺🇸 США 18"
+      - "★ 🇺🇸 США 19"
+      - "🇺🇸 США 20"
+      - "★ 🇺🇸 США 21"
+      - "★ 🇺🇸 США 22"
+      - "★ 🇯🇵 Япония 1"
+      - "🇯🇵 Япония 2"
       - "★ 🇰🇷 Корея 1"
       - "★ 🇰🇷 Корея 2"
-      - "★ 🇳🇱 Нидерланды 8"
-      - "🇫🇷 Франция 2"
-      - "★ 🇩🇪 Германия 4"
-      - "★ 🇭🇰 Гонконг 1"
-      - "★ 🇫🇷 Франция 3"
-      - "★ 🇵🇱 Польша 1"
-      - "★ 🇭🇰 Гонконг 2"
-      - "★ 🇭🇰 Гонконг 3"
-      - "★ 🇩🇪 Германия 5"
-      - "★ 🇦🇹 Австрия 1"
-      - "🇩🇪 Германия 6"
-      - "★ 🇩🇪 Германия 7"
-      - "★ 🇮🇩 Индонезия 1"
-      - "★ 🇹🇼 Тайвань 1"
-      - "★ 🇮🇹 Италия 1"
-      - "★ 🇸🇬 Сингапур 1"
-      - "★ 🇩🇪 Германия 8"
-      - "★ 🇭🇰 Гонконг 4"
-      - "★ 🇳🇱 Нидерланды 9"
-      - "🇪🇸 Испания 1"
-      - "★ 🇩🇪 Германия 9"
-      - "🇵🇱 Польша 2"
-      - "★ 🇩🇪 Германия 10"
-      - "★ 🇸🇬 Сингапур 2"
-      - "★ 🇫🇮 Финляндия 1"
-      - "★ 🇫🇮 Финляндия 2"
-      - "🇸🇪 Швеция 1"
-      - "★ 🇵🇱 Польша 3"
-      - "🇬🇷 GR 1"
-      - "★ 🇩🇪 Германия 11"
-      - "★ 🇸🇬 Сингапур 3"
-      - "★ 🇧🇬 Болгария 1"
-      - "★ 🇸🇦 SA 1"
-      - "★ 🇩🇪 Германия 12"
+      - "★ 🇬🇧 Великобритания 1"
+      - "★ 🇰🇷 Корея 3"
+      - "★ 🇰🇷 Корея 4"
+      - "🇰🇷 Корея 5"
+      - "★ 🇰🇷 Корея 6"
+      - "★ 🇬🇧 Великобритания 2"
+      - "★ 🇳🇱 Нидерланды 1"
+      - "★ 🇳🇱 Нидерланды 2"
+      - "🇳🇱 Нидерланды 3"
+      - "🇳🇱 Нидерланды 4"
+      - "🇺🇸 США 23"
+      - "★ 🇲🇩 Молдова 1"
+      - "🇫🇷 Франция 1"
+      - "★ 🇩🇪 Германия 1"
+      - "★ 🇱🇺 Люксембург 1"
+      - "★ 🇲🇩 Молдова 2"
+      - "★ 🇫🇷 Франция 2"
+      - "★ 🇱🇺 Люксембург 2"
+      - "★ 🇳🇱 Нидерланды 5"
+      - "★ 🇪🇪 Эстония 1"
+      - "★ 🇮🇸 IS 1"
+      - "🇳🇱 Нидерланды 6"
+      - "★ 🇮🇸 IS 2"
+      - "🇫🇷 Франция 3"
       - "★ 🇫🇷 Франция 4"
-      - "★ 🇫🇮 Финляндия 3"
-      - "★ 🇳🇱 Нидерланды 10"
-      - "★ 🇸🇬 Сингапур 4"
-      - "★ 🇳🇱 Нидерланды 11"
-      - "★ 🇳🇱 Нидерланды 12"
-      - "★ 🇫🇮 Финляндия 4"
-      - "★ 🇳🇱 Нидерланды 13"
-      - "★ 🇺🇸 США 17"
-      - "★ 🇸🇬 Сингапур 5"
-      - "🇮🇪 Ирландия 1"
-      - "★ 🇷🇴 Румыния 1"
-      - "🇩🇪 Германия 13"
-      - "🇫🇮 Финляндия 5"
-      - "🇭🇰 Гонконг 5"
-      - "★ 🇵🇱 Польша 4"
-      - "🇫🇮 Финляндия 6"
-      - "★ 🇬🇧 Великобритания 3"
+      - "🇭🇰 Гонконг 1"
+      - "★ 🇪🇪 Эстония 2"
+      - "🇩🇪 Германия 2"
+      - "🇫🇷 Франция 5"
+      - "🇭🇰 Гонконг 2"
+      - "🇩🇪 Германия 3"
+      - "★ 🇫🇷 Франция 6"
+      - "★ 🇹🇼 Тайвань 1"
+      - "★ 🇭🇰 Гонконг 3"
+      - "★ 🇩🇪 Германия 4"
+      - "★ 🇭🇰 Гонконг 4"
+      - "★ 🇫🇷 Франция 7"
+      - "★ 🇵🇱 Польша 1"
+      - "★ 🇳🇱 Нидерланды 7"
+      - "★ 🇩🇪 Германия 5"
+      - "★ 🇮🇹 Италия 1"
+      - "★ 🇭🇰 Гонконг 5"
+      - "★ 🇩🇪 Германия 6"
+      - "🇩🇪 Германия 7"
+      - "★ 🇫🇷 Франция 8"
       - "★ 🇭🇰 Гонконг 6"
+      - "🇸🇬 Сингапур 1"
+      - "★ 🇧🇷 Бразилия 1"
+      - "★ 🇧🇷 Бразилия 2"
+      - "★ 🇧🇷 Бразилия 3"
+      - "★ 🇧🇷 Бразилия 4"
+      - "★ 🇧🇷 Бразилия 5"
+      - "★ 🇧🇷 Бразилия 6"
+      - "★ 🇧🇷 Бразилия 7"
+      - "★ 🇧🇷 Бразилия 8"
+      - "★ 🇸🇪 Швеция 1"
+      - "★ 🇸🇬 Сингапур 2"
+      - "★ 🇸🇬 Сингапур 3"
+      - "★ 🇮🇩 Индонезия 1"
+      - "★ 🇩🇪 Германия 8"
+      - "🇬🇷 GR 1"
+      - "★ 🇫🇮 Финляндия 1"
+      - "★ 🇸🇬 Сингапур 4"
+      - "★ 🇭🇰 Гонконг 7"
+      - "★ 🇧🇬 Болгария 1"
+      - "★ 🇩🇪 Германия 9"
+      - "🇪🇸 Испания 1"
+      - "★ 🇳🇱 Нидерланды 8"
+      - "★ 🇮🇪 Ирландия 1"
+      - "★ 🇸🇦 SA 1"
+      - "★ 🇯🇵 Япония 3"
+      - "★ 🇯🇵 Япония 4"
+      - "🇳🇱 Нидерланды 9"
+      - "🇩🇪 Германия 10"
+      - "🇩🇪 Германия 11"
       - "★ 🇮🇪 Ирландия 2"
+      - "★ 🇺🇸 США 24"
+      - "★ 🇫🇮 Финляндия 2"
+      - "🇺🇸 США 25"
+      - "🇯🇵 Япония 5"
+      - "🇹🇷 Турция 1"
+      - "★ 🇬🇧 Великобритания 3"
+      - "★ 🇳🇱 Нидерланды 10"
+      - "★ 🇨🇭 Швейцария 1"
       - "🇺🇸 США БС 1"
       - "🇺🇸 США БС 2"
       - "🇺🇸 США БС 3"
       - "🇺🇸 США БС 4"
-      - "🇫🇷 Франция БС 1"
       - "🇳🇱 Нидерланды БС 1"
+      - "🇫🇷 Франция БС 1"
       - "🇪🇸 Испания БС 1"
       - "🇳🇱 Нидерланды БС 2"
-      - "🇫🇮 Финляндия БС 1"
-      - "🇳🇱 Нидерланды БС 3"
-      - "🇵🇱 Польша БС 1"
-      - "🇳🇱 Нидерланды БС 4"
       - "🇩🇪 Германия БС 1"
-      - "🇵🇱 Польша БС 2"
       - "🇮🇳 Индия БС 1"
-      - "🇫🇮 Финляндия БС 2"
-      - "🇫🇮 Финляндия БС 3"
-      - "🇫🇮 Финляндия БС 4"
-      - "🇺🇸 США БС 5"
-      - "🇷🇴 Румыния БС 1"
+      - "🇫🇮 Финляндия БС 1"
+      - "🇵🇱 Польша БС 1"
+      - "🇳🇱 Нидерланды БС 3"
+      - "🇳🇱 Нидерланды БС 4"
+      - "🇳🇱 Нидерланды БС 5"
+      - "🇳🇱 Нидерланды БС 6"
+      - "🇵🇱 Польша БС 2"
+      - "🇳🇱 Нидерланды БС 7"
       - "🇵🇱 Польша БС 3"
+      - "🇷🇴 Румыния БС 1"
+      - "🇺🇸 США БС 5"
       - DIRECT
   - name: "🌐 Умный"
     type: fallback
@@ -1416,92 +1762,115 @@ proxy-groups:
     tolerance: 150
     proxies:
       - "★ 🇺🇸 США 1"
-      - "★ 🇺🇸 США 2"
+      - "🇺🇸 США 2"
       - "★ 🇺🇸 США 3"
       - "★ 🇺🇸 США 4"
-      - "🇺🇸 США 5"
+      - "★ 🇺🇸 США 5"
       - "★ 🇺🇸 США 6"
       - "★ 🇺🇸 США 7"
       - "★ 🇺🇸 США 8"
       - "★ 🇺🇸 США 9"
-      - "🇺🇸 США 10"
-      - "★ 🇺🇸 США 11"
+      - "★ 🇺🇸 США 10"
+      - "🇺🇸 США 11"
       - "★ 🇺🇸 США 12"
       - "★ 🇺🇸 США 13"
       - "★ 🇺🇸 США 14"
-      - "🇯🇵 Япония 1"
       - "★ 🇺🇸 США 15"
       - "★ 🇺🇸 США 16"
-      - "★ 🇯🇵 Япония 2"
-      - "★ 🇳🇱 Нидерланды 1"
-      - "★ 🇬🇧 Великобритания 1"
-      - "★ 🇬🇧 Великобритания 2"
-      - "★ 🇳🇱 Нидерланды 2"
-      - "★ 🇳🇱 Нидерланды 3"
-      - "★ 🇳🇱 Нидерланды 4"
-      - "★ 🇳🇱 Нидерланды 5"
-      - "★ 🇳🇱 Нидерланды 6"
-      - "★ 🇩🇪 Германия 1"
-      - "★ 🇩🇪 Германия 2"
-      - "★ 🇩🇪 Германия 3"
-      - "🇫🇷 Франция 1"
-      - "🇳🇱 Нидерланды 7"
+      - "★ 🇺🇸 США 17"
+      - "★ 🇺🇸 США 18"
+      - "★ 🇺🇸 США 19"
+      - "🇺🇸 США 20"
+      - "★ 🇺🇸 США 21"
+      - "★ 🇺🇸 США 22"
+      - "★ 🇯🇵 Япония 1"
+      - "🇯🇵 Япония 2"
       - "★ 🇰🇷 Корея 1"
       - "★ 🇰🇷 Корея 2"
-      - "★ 🇳🇱 Нидерланды 8"
-      - "🇫🇷 Франция 2"
-      - "★ 🇩🇪 Германия 4"
-      - "★ 🇭🇰 Гонконг 1"
-      - "★ 🇫🇷 Франция 3"
-      - "★ 🇵🇱 Польша 1"
-      - "★ 🇭🇰 Гонконг 2"
-      - "★ 🇭🇰 Гонконг 3"
-      - "★ 🇩🇪 Германия 5"
-      - "★ 🇦🇹 Австрия 1"
-      - "🇩🇪 Германия 6"
-      - "★ 🇩🇪 Германия 7"
-      - "★ 🇮🇩 Индонезия 1"
-      - "★ 🇹🇼 Тайвань 1"
-      - "★ 🇮🇹 Италия 1"
-      - "★ 🇸🇬 Сингапур 1"
-      - "★ 🇩🇪 Германия 8"
-      - "★ 🇭🇰 Гонконг 4"
-      - "★ 🇳🇱 Нидерланды 9"
-      - "🇪🇸 Испания 1"
-      - "★ 🇩🇪 Германия 9"
-      - "🇵🇱 Польша 2"
-      - "★ 🇩🇪 Германия 10"
-      - "★ 🇸🇬 Сингапур 2"
-      - "★ 🇫🇮 Финляндия 1"
-      - "★ 🇫🇮 Финляндия 2"
-      - "🇸🇪 Швеция 1"
-      - "★ 🇵🇱 Польша 3"
-      - "🇬🇷 GR 1"
-      - "★ 🇩🇪 Германия 11"
-      - "★ 🇸🇬 Сингапур 3"
-      - "★ 🇧🇬 Болгария 1"
-      - "★ 🇸🇦 SA 1"
-      - "★ 🇩🇪 Германия 12"
+      - "★ 🇬🇧 Великобритания 1"
+      - "★ 🇰🇷 Корея 3"
+      - "★ 🇰🇷 Корея 4"
+      - "🇰🇷 Корея 5"
+      - "★ 🇰🇷 Корея 6"
+      - "★ 🇬🇧 Великобритания 2"
+      - "★ 🇳🇱 Нидерланды 1"
+      - "★ 🇳🇱 Нидерланды 2"
+      - "🇳🇱 Нидерланды 3"
+      - "🇳🇱 Нидерланды 4"
+      - "🇺🇸 США 23"
+      - "★ 🇲🇩 Молдова 1"
+      - "🇫🇷 Франция 1"
+      - "★ 🇩🇪 Германия 1"
+      - "★ 🇱🇺 Люксембург 1"
+      - "★ 🇲🇩 Молдова 2"
+      - "★ 🇫🇷 Франция 2"
+      - "★ 🇱🇺 Люксембург 2"
+      - "★ 🇳🇱 Нидерланды 5"
+      - "★ 🇪🇪 Эстония 1"
+      - "★ 🇮🇸 IS 1"
+      - "🇳🇱 Нидерланды 6"
+      - "★ 🇮🇸 IS 2"
+      - "🇫🇷 Франция 3"
       - "★ 🇫🇷 Франция 4"
-      - "★ 🇫🇮 Финляндия 3"
-      - "★ 🇳🇱 Нидерланды 10"
-      - "★ 🇸🇬 Сингапур 4"
-      - "★ 🇳🇱 Нидерланды 11"
-      - "★ 🇳🇱 Нидерланды 12"
-      - "★ 🇫🇮 Финляндия 4"
-      - "★ 🇳🇱 Нидерланды 13"
-      - "★ 🇺🇸 США 17"
-      - "★ 🇸🇬 Сингапур 5"
-      - "🇮🇪 Ирландия 1"
-      - "★ 🇷🇴 Румыния 1"
-      - "🇩🇪 Германия 13"
-      - "🇫🇮 Финляндия 5"
-      - "🇭🇰 Гонконг 5"
-      - "★ 🇵🇱 Польша 4"
-      - "🇫🇮 Финляндия 6"
-      - "★ 🇬🇧 Великобритания 3"
+      - "🇭🇰 Гонконг 1"
+      - "★ 🇪🇪 Эстония 2"
+      - "🇩🇪 Германия 2"
+      - "🇫🇷 Франция 5"
+      - "🇭🇰 Гонконг 2"
+      - "🇩🇪 Германия 3"
+      - "★ 🇫🇷 Франция 6"
+      - "★ 🇹🇼 Тайвань 1"
+      - "★ 🇭🇰 Гонконг 3"
+      - "★ 🇩🇪 Германия 4"
+      - "★ 🇭🇰 Гонконг 4"
+      - "★ 🇫🇷 Франция 7"
+      - "★ 🇵🇱 Польша 1"
+      - "★ 🇳🇱 Нидерланды 7"
+      - "★ 🇩🇪 Германия 5"
+      - "★ 🇮🇹 Италия 1"
+      - "★ 🇭🇰 Гонконг 5"
+      - "★ 🇩🇪 Германия 6"
+      - "🇩🇪 Германия 7"
+      - "★ 🇫🇷 Франция 8"
       - "★ 🇭🇰 Гонконг 6"
+      - "🇸🇬 Сингапур 1"
+      - "★ 🇧🇷 Бразилия 1"
+      - "★ 🇧🇷 Бразилия 2"
+      - "★ 🇧🇷 Бразилия 3"
+      - "★ 🇧🇷 Бразилия 4"
+      - "★ 🇧🇷 Бразилия 5"
+      - "★ 🇧🇷 Бразилия 6"
+      - "★ 🇧🇷 Бразилия 7"
+      - "★ 🇧🇷 Бразилия 8"
+      - "★ 🇸🇪 Швеция 1"
+      - "★ 🇸🇬 Сингапур 2"
+      - "★ 🇸🇬 Сингапур 3"
+      - "★ 🇮🇩 Индонезия 1"
+      - "★ 🇩🇪 Германия 8"
+      - "🇬🇷 GR 1"
+      - "★ 🇫🇮 Финляндия 1"
+      - "★ 🇸🇬 Сингапур 4"
+      - "★ 🇭🇰 Гонконг 7"
+      - "★ 🇧🇬 Болгария 1"
+      - "★ 🇩🇪 Германия 9"
+      - "🇪🇸 Испания 1"
+      - "★ 🇳🇱 Нидерланды 8"
+      - "★ 🇮🇪 Ирландия 1"
+      - "★ 🇸🇦 SA 1"
+      - "★ 🇯🇵 Япония 3"
+      - "★ 🇯🇵 Япония 4"
+      - "🇳🇱 Нидерланды 9"
+      - "🇩🇪 Германия 10"
+      - "🇩🇪 Германия 11"
       - "★ 🇮🇪 Ирландия 2"
+      - "★ 🇺🇸 США 24"
+      - "★ 🇫🇮 Финляндия 2"
+      - "🇺🇸 США 25"
+      - "🇯🇵 Япония 5"
+      - "🇹🇷 Турция 1"
+      - "★ 🇬🇧 Великобритания 3"
+      - "★ 🇳🇱 Нидерланды 10"
+      - "★ 🇨🇭 Швейцария 1"
   - name: "⚪ Авто БС"
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -1512,23 +1881,23 @@ proxy-groups:
       - "🇺🇸 США БС 2"
       - "🇺🇸 США БС 3"
       - "🇺🇸 США БС 4"
-      - "🇫🇷 Франция БС 1"
       - "🇳🇱 Нидерланды БС 1"
+      - "🇫🇷 Франция БС 1"
       - "🇪🇸 Испания БС 1"
       - "🇳🇱 Нидерланды БС 2"
-      - "🇫🇮 Финляндия БС 1"
-      - "🇳🇱 Нидерланды БС 3"
-      - "🇵🇱 Польша БС 1"
-      - "🇳🇱 Нидерланды БС 4"
       - "🇩🇪 Германия БС 1"
-      - "🇵🇱 Польша БС 2"
       - "🇮🇳 Индия БС 1"
-      - "🇫🇮 Финляндия БС 2"
-      - "🇫🇮 Финляндия БС 3"
-      - "🇫🇮 Финляндия БС 4"
-      - "🇺🇸 США БС 5"
-      - "🇷🇴 Румыния БС 1"
+      - "🇫🇮 Финляндия БС 1"
+      - "🇵🇱 Польша БС 1"
+      - "🇳🇱 Нидерланды БС 3"
+      - "🇳🇱 Нидерланды БС 4"
+      - "🇳🇱 Нидерланды БС 5"
+      - "🇳🇱 Нидерланды БС 6"
+      - "🇵🇱 Польша БС 2"
+      - "🇳🇱 Нидерланды БС 7"
       - "🇵🇱 Польша БС 3"
+      - "🇷🇴 Румыния БС 1"
+      - "🇺🇸 США БС 5"
   - name: "★ Gemini"
     type: select
     proxies:
@@ -1543,101 +1912,114 @@ proxy-groups:
     tolerance: 150
     proxies:
       - "★ 🇺🇸 США 1"
-      - "★ 🇺🇸 США 2"
       - "★ 🇺🇸 США 3"
       - "★ 🇺🇸 США 4"
+      - "★ 🇺🇸 США 5"
       - "★ 🇺🇸 США 6"
       - "★ 🇺🇸 США 7"
       - "★ 🇺🇸 США 8"
       - "★ 🇺🇸 США 9"
-      - "★ 🇺🇸 США 11"
+      - "★ 🇺🇸 США 10"
       - "★ 🇺🇸 США 12"
       - "★ 🇺🇸 США 13"
       - "★ 🇺🇸 США 14"
       - "★ 🇺🇸 США 15"
       - "★ 🇺🇸 США 16"
-      - "★ 🇯🇵 Япония 2"
-      - "★ 🇳🇱 Нидерланды 1"
-      - "★ 🇬🇧 Великобритания 1"
-      - "★ 🇬🇧 Великобритания 2"
-      - "★ 🇳🇱 Нидерланды 2"
-      - "★ 🇳🇱 Нидерланды 3"
-      - "★ 🇳🇱 Нидерланды 4"
-      - "★ 🇳🇱 Нидерланды 5"
-      - "★ 🇳🇱 Нидерланды 6"
-      - "★ 🇩🇪 Германия 1"
-      - "★ 🇩🇪 Германия 2"
-      - "★ 🇩🇪 Германия 3"
+      - "★ 🇺🇸 США 17"
+      - "★ 🇺🇸 США 18"
+      - "★ 🇺🇸 США 19"
+      - "★ 🇺🇸 США 21"
+      - "★ 🇺🇸 США 22"
+      - "★ 🇯🇵 Япония 1"
       - "★ 🇰🇷 Корея 1"
       - "★ 🇰🇷 Корея 2"
-      - "★ 🇳🇱 Нидерланды 8"
-      - "★ 🇩🇪 Германия 4"
-      - "★ 🇭🇰 Гонконг 1"
-      - "★ 🇫🇷 Франция 3"
-      - "★ 🇵🇱 Польша 1"
-      - "★ 🇭🇰 Гонконг 2"
-      - "★ 🇭🇰 Гонконг 3"
-      - "★ 🇩🇪 Германия 5"
-      - "★ 🇦🇹 Австрия 1"
-      - "★ 🇩🇪 Германия 7"
-      - "★ 🇮🇩 Индонезия 1"
-      - "★ 🇹🇼 Тайвань 1"
-      - "★ 🇮🇹 Италия 1"
-      - "★ 🇸🇬 Сингапур 1"
-      - "★ 🇩🇪 Германия 8"
-      - "★ 🇭🇰 Гонконг 4"
-      - "★ 🇳🇱 Нидерланды 9"
-      - "★ 🇩🇪 Германия 9"
-      - "★ 🇩🇪 Германия 10"
-      - "★ 🇸🇬 Сингапур 2"
-      - "★ 🇫🇮 Финляндия 1"
-      - "★ 🇫🇮 Финляндия 2"
-      - "★ 🇵🇱 Польша 3"
-      - "★ 🇩🇪 Германия 11"
-      - "★ 🇸🇬 Сингапур 3"
-      - "★ 🇧🇬 Болгария 1"
-      - "★ 🇸🇦 SA 1"
-      - "★ 🇩🇪 Германия 12"
+      - "★ 🇬🇧 Великобритания 1"
+      - "★ 🇰🇷 Корея 3"
+      - "★ 🇰🇷 Корея 4"
+      - "★ 🇰🇷 Корея 6"
+      - "★ 🇬🇧 Великобритания 2"
+      - "★ 🇳🇱 Нидерланды 1"
+      - "★ 🇳🇱 Нидерланды 2"
+      - "★ 🇲🇩 Молдова 1"
+      - "★ 🇩🇪 Германия 1"
+      - "★ 🇱🇺 Люксембург 1"
+      - "★ 🇲🇩 Молдова 2"
+      - "★ 🇫🇷 Франция 2"
+      - "★ 🇱🇺 Люксембург 2"
+      - "★ 🇳🇱 Нидерланды 5"
+      - "★ 🇪🇪 Эстония 1"
+      - "★ 🇮🇸 IS 1"
+      - "★ 🇮🇸 IS 2"
       - "★ 🇫🇷 Франция 4"
-      - "★ 🇫🇮 Финляндия 3"
-      - "★ 🇳🇱 Нидерланды 10"
-      - "★ 🇸🇬 Сингапур 4"
-      - "★ 🇳🇱 Нидерланды 11"
-      - "★ 🇳🇱 Нидерланды 12"
-      - "★ 🇫🇮 Финляндия 4"
-      - "★ 🇳🇱 Нидерланды 13"
-      - "★ 🇺🇸 США 17"
-      - "★ 🇸🇬 Сингапур 5"
-      - "★ 🇷🇴 Румыния 1"
-      - "★ 🇵🇱 Польша 4"
-      - "★ 🇬🇧 Великобритания 3"
+      - "★ 🇪🇪 Эстония 2"
+      - "★ 🇫🇷 Франция 6"
+      - "★ 🇹🇼 Тайвань 1"
+      - "★ 🇭🇰 Гонконг 3"
+      - "★ 🇩🇪 Германия 4"
+      - "★ 🇭🇰 Гонконг 4"
+      - "★ 🇫🇷 Франция 7"
+      - "★ 🇵🇱 Польша 1"
+      - "★ 🇳🇱 Нидерланды 7"
+      - "★ 🇩🇪 Германия 5"
+      - "★ 🇮🇹 Италия 1"
+      - "★ 🇭🇰 Гонконг 5"
+      - "★ 🇩🇪 Германия 6"
+      - "★ 🇫🇷 Франция 8"
       - "★ 🇭🇰 Гонконг 6"
+      - "★ 🇧🇷 Бразилия 1"
+      - "★ 🇧🇷 Бразилия 2"
+      - "★ 🇧🇷 Бразилия 3"
+      - "★ 🇧🇷 Бразилия 4"
+      - "★ 🇧🇷 Бразилия 5"
+      - "★ 🇧🇷 Бразилия 6"
+      - "★ 🇧🇷 Бразилия 7"
+      - "★ 🇧🇷 Бразилия 8"
+      - "★ 🇸🇪 Швеция 1"
+      - "★ 🇸🇬 Сингапур 2"
+      - "★ 🇸🇬 Сингапур 3"
+      - "★ 🇮🇩 Индонезия 1"
+      - "★ 🇩🇪 Германия 8"
+      - "★ 🇫🇮 Финляндия 1"
+      - "★ 🇸🇬 Сингапур 4"
+      - "★ 🇭🇰 Гонконг 7"
+      - "★ 🇧🇬 Болгария 1"
+      - "★ 🇩🇪 Германия 9"
+      - "★ 🇳🇱 Нидерланды 8"
+      - "★ 🇮🇪 Ирландия 1"
+      - "★ 🇸🇦 SA 1"
+      - "★ 🇯🇵 Япония 3"
+      - "★ 🇯🇵 Япония 4"
       - "★ 🇮🇪 Ирландия 2"
+      - "★ 🇺🇸 США 24"
+      - "★ 🇫🇮 Финляндия 2"
+      - "★ 🇬🇧 Великобритания 3"
+      - "★ 🇳🇱 Нидерланды 10"
+      - "★ 🇨🇭 Швейцария 1"
   - name: "🌍 Страны"
     type: select
     proxies:
       - "⚫ 🇺🇸 США"
       - "⚫ 🇩🇪 Германия"
       - "⚫ 🇳🇱 Нидерланды"
-      - "⚫ 🇫🇮 Финляндия"
-      - "⚫ 🇭🇰 Гонконг"
-      - "⚫ 🇸🇬 Сингапур"
+      - "⚫ 🇧🇷 Бразилия"
       - "⚫ 🇫🇷 Франция"
-      - "⚫ 🇵🇱 Польша"
-      - "⚫ 🇬🇧 Великобритания"
-      - "⚫ 🇮🇪 Ирландия"
-      - "⚫ 🇯🇵 Япония"
+      - "⚫ 🇭🇰 Гонконг"
       - "⚫ 🇰🇷 Корея"
-      - "⚫ 🇦🇹 Австрия"
-      - "⚫ 🇧🇬 Болгария"
-      - "⚫ 🇪🇸 Испания"
-      - "⚫ 🇬🇷 GR"
-      - "⚪ 🇺🇸 США"
-      - "⚪ 🇫🇮 Финляндия"
+      - "⚫ 🇯🇵 Япония"
+      - "⚫ 🇸🇬 Сингапур"
+      - "⚫ 🇬🇧 Великобритания"
+      - "⚫ 🇪🇪 Эстония"
+      - "⚫ 🇫🇮 Финляндия"
+      - "⚫ 🇮🇪 Ирландия"
+      - "⚫ 🇮🇸 IS"
+      - "⚫ 🇱🇺 Люксембург"
+      - "⚫ 🇲🇩 Молдова"
       - "⚪ 🇳🇱 Нидерланды"
+      - "⚪ 🇺🇸 США"
       - "⚪ 🇵🇱 Польша"
       - "⚪ 🇩🇪 Германия"
       - "⚪ 🇪🇸 Испания"
+      - "⚪ 🇫🇮 Финляндия"
       - "⚪ 🇫🇷 Франция"
       - "⚪ 🇮🇳 Индия"
       - "⚪ 🇷🇴 Румыния"
@@ -1645,131 +2027,159 @@ proxy-groups:
     type: select
     proxies:
       - "★ 🇺🇸 США 1"
-      - "★ 🇺🇸 США 2"
+      - "🇺🇸 США 2"
       - "★ 🇺🇸 США 3"
       - "★ 🇺🇸 США 4"
-      - "🇺🇸 США 5"
+      - "★ 🇺🇸 США 5"
       - "★ 🇺🇸 США 6"
       - "★ 🇺🇸 США 7"
       - "★ 🇺🇸 США 8"
       - "★ 🇺🇸 США 9"
-      - "🇺🇸 США 10"
-      - "★ 🇺🇸 США 11"
+      - "★ 🇺🇸 США 10"
+      - "🇺🇸 США 11"
       - "★ 🇺🇸 США 12"
       - "★ 🇺🇸 США 13"
       - "★ 🇺🇸 США 14"
       - "★ 🇺🇸 США 15"
       - "★ 🇺🇸 США 16"
       - "★ 🇺🇸 США 17"
+      - "★ 🇺🇸 США 18"
+      - "★ 🇺🇸 США 19"
+      - "🇺🇸 США 20"
+      - "★ 🇺🇸 США 21"
+      - "★ 🇺🇸 США 22"
+      - "🇺🇸 США 23"
+      - "★ 🇺🇸 США 24"
+      - "🇺🇸 США 25"
   - name: "⚫ 🇩🇪 Германия"
     type: select
     proxies:
       - "★ 🇩🇪 Германия 1"
-      - "★ 🇩🇪 Германия 2"
-      - "★ 🇩🇪 Германия 3"
+      - "🇩🇪 Германия 2"
+      - "🇩🇪 Германия 3"
       - "★ 🇩🇪 Германия 4"
       - "★ 🇩🇪 Германия 5"
-      - "🇩🇪 Германия 6"
-      - "★ 🇩🇪 Германия 7"
+      - "★ 🇩🇪 Германия 6"
+      - "🇩🇪 Германия 7"
       - "★ 🇩🇪 Германия 8"
       - "★ 🇩🇪 Германия 9"
-      - "★ 🇩🇪 Германия 10"
-      - "★ 🇩🇪 Германия 11"
-      - "★ 🇩🇪 Германия 12"
-      - "🇩🇪 Германия 13"
+      - "🇩🇪 Германия 10"
+      - "🇩🇪 Германия 11"
   - name: "⚫ 🇳🇱 Нидерланды"
     type: select
     proxies:
       - "★ 🇳🇱 Нидерланды 1"
       - "★ 🇳🇱 Нидерланды 2"
-      - "★ 🇳🇱 Нидерланды 3"
-      - "★ 🇳🇱 Нидерланды 4"
+      - "🇳🇱 Нидерланды 3"
+      - "🇳🇱 Нидерланды 4"
       - "★ 🇳🇱 Нидерланды 5"
-      - "★ 🇳🇱 Нидерланды 6"
-      - "🇳🇱 Нидерланды 7"
+      - "🇳🇱 Нидерланды 6"
+      - "★ 🇳🇱 Нидерланды 7"
       - "★ 🇳🇱 Нидерланды 8"
-      - "★ 🇳🇱 Нидерланды 9"
+      - "🇳🇱 Нидерланды 9"
       - "★ 🇳🇱 Нидерланды 10"
-      - "★ 🇳🇱 Нидерланды 11"
-      - "★ 🇳🇱 Нидерланды 12"
-      - "★ 🇳🇱 Нидерланды 13"
-  - name: "⚫ 🇫🇮 Финляндия"
+  - name: "⚫ 🇧🇷 Бразилия"
     type: select
     proxies:
-      - "★ 🇫🇮 Финляндия 1"
-      - "★ 🇫🇮 Финляндия 2"
-      - "★ 🇫🇮 Финляндия 3"
-      - "★ 🇫🇮 Финляндия 4"
-      - "🇫🇮 Финляндия 5"
-      - "🇫🇮 Финляндия 6"
-  - name: "⚫ 🇭🇰 Гонконг"
-    type: select
-    proxies:
-      - "★ 🇭🇰 Гонконг 1"
-      - "★ 🇭🇰 Гонконг 2"
-      - "★ 🇭🇰 Гонконг 3"
-      - "★ 🇭🇰 Гонконг 4"
-      - "🇭🇰 Гонконг 5"
-      - "★ 🇭🇰 Гонконг 6"
-  - name: "⚫ 🇸🇬 Сингапур"
-    type: select
-    proxies:
-      - "★ 🇸🇬 Сингапур 1"
-      - "★ 🇸🇬 Сингапур 2"
-      - "★ 🇸🇬 Сингапур 3"
-      - "★ 🇸🇬 Сингапур 4"
-      - "★ 🇸🇬 Сингапур 5"
+      - "★ 🇧🇷 Бразилия 1"
+      - "★ 🇧🇷 Бразилия 2"
+      - "★ 🇧🇷 Бразилия 3"
+      - "★ 🇧🇷 Бразилия 4"
+      - "★ 🇧🇷 Бразилия 5"
+      - "★ 🇧🇷 Бразилия 6"
+      - "★ 🇧🇷 Бразилия 7"
+      - "★ 🇧🇷 Бразилия 8"
   - name: "⚫ 🇫🇷 Франция"
     type: select
     proxies:
       - "🇫🇷 Франция 1"
-      - "🇫🇷 Франция 2"
-      - "★ 🇫🇷 Франция 3"
+      - "★ 🇫🇷 Франция 2"
+      - "🇫🇷 Франция 3"
       - "★ 🇫🇷 Франция 4"
-  - name: "⚫ 🇵🇱 Польша"
+      - "🇫🇷 Франция 5"
+      - "★ 🇫🇷 Франция 6"
+      - "★ 🇫🇷 Франция 7"
+      - "★ 🇫🇷 Франция 8"
+  - name: "⚫ 🇭🇰 Гонконг"
     type: select
     proxies:
-      - "★ 🇵🇱 Польша 1"
-      - "🇵🇱 Польша 2"
-      - "★ 🇵🇱 Польша 3"
-      - "★ 🇵🇱 Польша 4"
+      - "🇭🇰 Гонконг 1"
+      - "🇭🇰 Гонконг 2"
+      - "★ 🇭🇰 Гонконг 3"
+      - "★ 🇭🇰 Гонконг 4"
+      - "★ 🇭🇰 Гонконг 5"
+      - "★ 🇭🇰 Гонконг 6"
+      - "★ 🇭🇰 Гонконг 7"
+  - name: "⚫ 🇰🇷 Корея"
+    type: select
+    proxies:
+      - "★ 🇰🇷 Корея 1"
+      - "★ 🇰🇷 Корея 2"
+      - "★ 🇰🇷 Корея 3"
+      - "★ 🇰🇷 Корея 4"
+      - "🇰🇷 Корея 5"
+      - "★ 🇰🇷 Корея 6"
+  - name: "⚫ 🇯🇵 Япония"
+    type: select
+    proxies:
+      - "★ 🇯🇵 Япония 1"
+      - "🇯🇵 Япония 2"
+      - "★ 🇯🇵 Япония 3"
+      - "★ 🇯🇵 Япония 4"
+      - "🇯🇵 Япония 5"
+  - name: "⚫ 🇸🇬 Сингапур"
+    type: select
+    proxies:
+      - "🇸🇬 Сингапур 1"
+      - "★ 🇸🇬 Сингапур 2"
+      - "★ 🇸🇬 Сингапур 3"
+      - "★ 🇸🇬 Сингапур 4"
   - name: "⚫ 🇬🇧 Великобритания"
     type: select
     proxies:
       - "★ 🇬🇧 Великобритания 1"
       - "★ 🇬🇧 Великобритания 2"
       - "★ 🇬🇧 Великобритания 3"
+  - name: "⚫ 🇪🇪 Эстония"
+    type: select
+    proxies:
+      - "★ 🇪🇪 Эстония 1"
+      - "★ 🇪🇪 Эстония 2"
+  - name: "⚫ 🇫🇮 Финляндия"
+    type: select
+    proxies:
+      - "★ 🇫🇮 Финляндия 1"
+      - "★ 🇫🇮 Финляндия 2"
   - name: "⚫ 🇮🇪 Ирландия"
     type: select
     proxies:
-      - "🇮🇪 Ирландия 1"
+      - "★ 🇮🇪 Ирландия 1"
       - "★ 🇮🇪 Ирландия 2"
-  - name: "⚫ 🇯🇵 Япония"
+  - name: "⚫ 🇮🇸 IS"
     type: select
     proxies:
-      - "🇯🇵 Япония 1"
-      - "★ 🇯🇵 Япония 2"
-  - name: "⚫ 🇰🇷 Корея"
+      - "★ 🇮🇸 IS 1"
+      - "★ 🇮🇸 IS 2"
+  - name: "⚫ 🇱🇺 Люксембург"
     type: select
     proxies:
-      - "★ 🇰🇷 Корея 1"
-      - "★ 🇰🇷 Корея 2"
-  - name: "⚫ 🇦🇹 Австрия"
+      - "★ 🇱🇺 Люксембург 1"
+      - "★ 🇱🇺 Люксембург 2"
+  - name: "⚫ 🇲🇩 Молдова"
     type: select
     proxies:
-      - "★ 🇦🇹 Австрия 1"
-  - name: "⚫ 🇧🇬 Болгария"
+      - "★ 🇲🇩 Молдова 1"
+      - "★ 🇲🇩 Молдова 2"
+  - name: "⚪ 🇳🇱 Нидерланды"
     type: select
     proxies:
-      - "★ 🇧🇬 Болгария 1"
-  - name: "⚫ 🇪🇸 Испания"
-    type: select
-    proxies:
-      - "🇪🇸 Испания 1"
-  - name: "⚫ 🇬🇷 GR"
-    type: select
-    proxies:
-      - "🇬🇷 GR 1"
+      - "🇳🇱 Нидерланды БС 1"
+      - "🇳🇱 Нидерланды БС 2"
+      - "🇳🇱 Нидерланды БС 3"
+      - "🇳🇱 Нидерланды БС 4"
+      - "🇳🇱 Нидерланды БС 5"
+      - "🇳🇱 Нидерланды БС 6"
+      - "🇳🇱 Нидерланды БС 7"
   - name: "⚪ 🇺🇸 США"
     type: select
     proxies:
@@ -1778,20 +2188,6 @@ proxy-groups:
       - "🇺🇸 США БС 3"
       - "🇺🇸 США БС 4"
       - "🇺🇸 США БС 5"
-  - name: "⚪ 🇫🇮 Финляндия"
-    type: select
-    proxies:
-      - "🇫🇮 Финляндия БС 1"
-      - "🇫🇮 Финляндия БС 2"
-      - "🇫🇮 Финляндия БС 3"
-      - "🇫🇮 Финляндия БС 4"
-  - name: "⚪ 🇳🇱 Нидерланды"
-    type: select
-    proxies:
-      - "🇳🇱 Нидерланды БС 1"
-      - "🇳🇱 Нидерланды БС 2"
-      - "🇳🇱 Нидерланды БС 3"
-      - "🇳🇱 Нидерланды БС 4"
   - name: "⚪ 🇵🇱 Польша"
     type: select
     proxies:
@@ -1806,6 +2202,10 @@ proxy-groups:
     type: select
     proxies:
       - "🇪🇸 Испания БС 1"
+  - name: "⚪ 🇫🇮 Финляндия"
+    type: select
+    proxies:
+      - "🇫🇮 Финляндия БС 1"
   - name: "⚪ 🇫🇷 Франция"
     type: select
     proxies:

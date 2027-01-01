@@ -2,7 +2,7 @@
 # profile-update-interval: 1
 # subscription-userinfo: upload=0; download=0; total=0
 # profile-web-page-url: https://uiran23.github.io/free-vpn-subscriptions/
-# Обновлено: 2027-01-01 16:38 UTC
+# Обновлено: 2027-01-01 18:31 UTC
 # Серверов: 12
 
 mixed-port: 7890
@@ -13,6 +13,20 @@ ipv6: false
 
 proxies:
   - name: "🇺🇸 США БС 1"
+    type: vless
+    server: "195.211.98.43"
+    port: 443
+    uuid: "1b4b11d5-4c2d-4533-9a55-636757cdee94"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA"
+      short-id: "9c56fddf237e8eaf"
+  - name: "🇺🇸 США БС 2"
     type: vless
     server: "38.145.220.193"
     port: 443
@@ -26,20 +40,6 @@ proxies:
     reality-opts:
       public-key: "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY"
       short-id: "446efed1ff571486"
-  - name: "🇺🇸 США БС 2"
-    type: vless
-    server: "15.204.97.219"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fuck.rkn"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
   - name: "🇺🇸 США БС 3"
     type: vless
     server: "108.181.14.35"
@@ -53,6 +53,20 @@ proxies:
     reality-opts:
       public-key: "grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg"
       short-id: "f31e089fd01a4285"
+  - name: "🇺🇸 США БС 4"
+    type: vless
+    server: "15.204.97.219"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
   - name: "🇳🇱 Нидерланды БС 1"
     type: vless
     server: "51.158.206.26"
@@ -110,20 +124,6 @@ proxies:
       short-id: "fa3ea655619a3e78"
   - name: "🇵🇱 Польша БС 2"
     type: vless
-    server: "cdn.playremote.stream"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    udp: true
-    network: "ws"
-    tls: true
-    servername: "cdn.playremote.stream"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.playremote.stream"
-  - name: "🇵🇱 Польша БС 3"
-    type: vless
     server: "cdn.dobrotogether.fun"
     port: 443
     uuid: "00000000-0000-0001-0000-000000000000"
@@ -149,7 +149,21 @@ proxies:
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
-  - name: "🇺🇸 США БС 4"
+  - name: "🇳🇱 Нидерланды БС 2"
+    type: vless
+    server: "cdn.playremote.stream"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    network: "ws"
+    tls: true
+    servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"
+  - name: "🇺🇸 США БС 5"
     type: vless
     server: "47.251.108.158"
     port: 443
@@ -159,16 +173,10 @@ proxies:
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.cloudflare.com"
-    client-fingerprint: "qq"
+    client-fingerprint: "ios"
     reality-opts:
       public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
       short-id: "896f52ba2cfca903"
-  - name: "🇵🇱 Польша БС 4"
-    type: hysteria2
-    server: "arena-pl.lalibobi.online"
-    port: 443
-    password: "cba11bd8-5b5f-436b-a006-3df053b31a83"
-    sni: "arena-pl.lalibobi.online"
 
 proxy-groups:
   - name: "PROXY"
@@ -179,15 +187,15 @@ proxy-groups:
       - "🇺🇸 США БС 1"
       - "🇺🇸 США БС 2"
       - "🇺🇸 США БС 3"
+      - "🇺🇸 США БС 4"
       - "🇳🇱 Нидерланды БС 1"
       - "🇫🇷 Франция БС 1"
       - "🇪🇸 Испания БС 1"
       - "🇵🇱 Польша БС 1"
       - "🇵🇱 Польша БС 2"
-      - "🇵🇱 Польша БС 3"
       - "🇮🇳 Индия БС 1"
-      - "🇺🇸 США БС 4"
-      - "🇵🇱 Польша БС 4"
+      - "🇳🇱 Нидерланды БС 2"
+      - "🇺🇸 США БС 5"
       - DIRECT
   - name: "⚪ Авто БС"
     type: url-test
@@ -198,31 +206,24 @@ proxy-groups:
       - "🇺🇸 США БС 1"
       - "🇺🇸 США БС 2"
       - "🇺🇸 США БС 3"
+      - "🇺🇸 США БС 4"
       - "🇳🇱 Нидерланды БС 1"
       - "🇫🇷 Франция БС 1"
       - "🇪🇸 Испания БС 1"
       - "🇵🇱 Польша БС 1"
       - "🇵🇱 Польша БС 2"
-      - "🇵🇱 Польша БС 3"
       - "🇮🇳 Индия БС 1"
-      - "🇺🇸 США БС 4"
-      - "🇵🇱 Польша БС 4"
+      - "🇳🇱 Нидерланды БС 2"
+      - "🇺🇸 США БС 5"
   - name: "🌍 Страны БС"
     type: select
     proxies:
-      - "⚪ 🇵🇱 Польша"
       - "⚪ 🇺🇸 США"
+      - "⚪ 🇳🇱 Нидерланды"
+      - "⚪ 🇵🇱 Польша"
       - "⚪ 🇪🇸 Испания"
       - "⚪ 🇫🇷 Франция"
       - "⚪ 🇮🇳 Индия"
-      - "⚪ 🇳🇱 Нидерланды"
-  - name: "⚪ 🇵🇱 Польша"
-    type: select
-    proxies:
-      - "🇵🇱 Польша БС 1"
-      - "🇵🇱 Польша БС 2"
-      - "🇵🇱 Польша БС 3"
-      - "🇵🇱 Польша БС 4"
   - name: "⚪ 🇺🇸 США"
     type: select
     proxies:
@@ -230,6 +231,17 @@ proxy-groups:
       - "🇺🇸 США БС 2"
       - "🇺🇸 США БС 3"
       - "🇺🇸 США БС 4"
+      - "🇺🇸 США БС 5"
+  - name: "⚪ 🇳🇱 Нидерланды"
+    type: select
+    proxies:
+      - "🇳🇱 Нидерланды БС 1"
+      - "🇳🇱 Нидерланды БС 2"
+  - name: "⚪ 🇵🇱 Польша"
+    type: select
+    proxies:
+      - "🇵🇱 Польша БС 1"
+      - "🇵🇱 Польша БС 2"
   - name: "⚪ 🇪🇸 Испания"
     type: select
     proxies:
@@ -242,10 +254,6 @@ proxy-groups:
     type: select
     proxies:
       - "🇮🇳 Индия БС 1"
-  - name: "⚪ 🇳🇱 Нидерланды"
-    type: select
-    proxies:
-      - "🇳🇱 Нидерланды БС 1"
 
 rules:
   - GEOIP,private,DIRECT,no-resolve

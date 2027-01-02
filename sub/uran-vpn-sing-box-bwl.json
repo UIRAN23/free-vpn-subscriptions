@@ -47,23 +47,27 @@
       "outbounds": [
         "auto-bwl",
         "🇺🇸 США",
-        "🇳🇱 Нидерланды",
-        "🇵🇱 Польша",
+        "🇫🇮 Финляндия",
         "🇪🇸 Испания",
         "🇫🇷 Франция",
         "🇮🇳 Индия",
+        "🇳🇱 Нидерланды",
+        "🇵🇱 Польша",
+        "🇷🇺 Россия",
         "🇺🇸 США БС 1",
         "🇺🇸 США БС 2",
         "🇺🇸 США БС 3",
         "🇺🇸 США БС 4",
-        "🇳🇱 Нидерланды БС 1",
         "🇫🇷 Франция БС 1",
+        "🇳🇱 Нидерланды БС 1",
+        "🇺🇸 США БС 5",
         "🇪🇸 Испания БС 1",
         "🇵🇱 Польша БС 1",
-        "🇵🇱 Польша БС 2",
+        "🇷🇺 Россия БС 1",
         "🇮🇳 Индия БС 1",
-        "🇳🇱 Нидерланды БС 2",
-        "🇺🇸 США БС 5"
+        "🇺🇸 США БС 6",
+        "🇫🇮 Финляндия БС 1",
+        "🇫🇮 Финляндия БС 2"
       ]
     },
     {
@@ -74,14 +78,16 @@
         "🇺🇸 США БС 2",
         "🇺🇸 США БС 3",
         "🇺🇸 США БС 4",
-        "🇳🇱 Нидерланды БС 1",
         "🇫🇷 Франция БС 1",
+        "🇳🇱 Нидерланды БС 1",
+        "🇺🇸 США БС 5",
         "🇪🇸 Испания БС 1",
         "🇵🇱 Польша БС 1",
-        "🇵🇱 Польша БС 2",
+        "🇷🇺 Россия БС 1",
         "🇮🇳 Индия БС 1",
-        "🇳🇱 Нидерланды БС 2",
-        "🇺🇸 США БС 5"
+        "🇺🇸 США БС 6",
+        "🇫🇮 Финляндия БС 1",
+        "🇫🇮 Финляндия БС 2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -95,7 +101,8 @@
         "🇺🇸 США БС 2",
         "🇺🇸 США БС 3",
         "🇺🇸 США БС 4",
-        "🇺🇸 США БС 5"
+        "🇺🇸 США БС 5",
+        "🇺🇸 США БС 6"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -103,21 +110,10 @@
     },
     {
       "type": "urltest",
-      "tag": "🇳🇱 Нидерланды",
+      "tag": "🇫🇮 Финляндия",
       "outbounds": [
-        "🇳🇱 Нидерланды БС 1",
-        "🇳🇱 Нидерланды БС 2"
-      ],
-      "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
-      "tolerance": 150
-    },
-    {
-      "type": "urltest",
-      "tag": "🇵🇱 Польша",
-      "outbounds": [
-        "🇵🇱 Польша БС 1",
-        "🇵🇱 Польша БС 2"
+        "🇫🇮 Финляндия БС 1",
+        "🇫🇮 Финляндия БС 2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m",
@@ -154,6 +150,36 @@
       "tolerance": 150
     },
     {
+      "type": "urltest",
+      "tag": "🇳🇱 Нидерланды",
+      "outbounds": [
+        "🇳🇱 Нидерланды БС 1"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 150
+    },
+    {
+      "type": "urltest",
+      "tag": "🇵🇱 Польша",
+      "outbounds": [
+        "🇵🇱 Польша БС 1"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 150
+    },
+    {
+      "type": "urltest",
+      "tag": "🇷🇺 Россия",
+      "outbounds": [
+        "🇷🇺 Россия БС 1"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 150
+    },
+    {
       "type": "direct",
       "tag": "direct"
     },
@@ -164,9 +190,9 @@
     {
       "type": "vless",
       "tag": "🇺🇸 США БС 1",
-      "server": "195.211.98.43",
+      "server": "47.253.226.114",
       "server_port": 443,
-      "uuid": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
+      "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
       "tls": {
         "enabled": true,
         "server_name": "www.cloudflare.com",
@@ -176,8 +202,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
-          "short_id": "9c56fddf237e8eaf"
+          "public_key": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
+          "short_id": ""
         }
       },
       "flow": "xtls-rprx-vision"
@@ -185,27 +211,6 @@
     {
       "type": "vless",
       "tag": "🇺🇸 США БС 2",
-      "server": "38.145.220.193",
-      "server_port": 443,
-      "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
-          "short_id": "446efed1ff571486"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 США БС 3",
       "server": "108.181.14.35",
       "server_port": 443,
       "uuid": "0c537c79-8bf2-450b-a713-6cbe938df91c",
@@ -225,6 +230,27 @@
     },
     {
       "type": "vless",
+      "tag": "🇺🇸 США БС 3",
+      "server": "38.145.220.193",
+      "server_port": 443,
+      "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
+          "short_id": "446efed1ff571486"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
       "tag": "🇺🇸 США БС 4",
       "server": "15.204.97.219",
       "server_port": 23576,
@@ -234,28 +260,7 @@
         "server_name": "fuck.rkn",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "short_id": "01"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱 Нидерланды БС 1",
-      "server": "51.158.206.26",
-      "server_port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "tls": {
-        "enabled": true,
-        "server_name": "fuck.rkn",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -284,6 +289,48 @@
           "short_id": "3d6eb45b18abfd6a"
         }
       }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 Нидерланды БС 1",
+      "server": "51.158.206.26",
+      "server_port": 23576,
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuck.rkn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+          "short_id": "01"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 США БС 5",
+      "server": "195.211.98.43",
+      "server_port": 443,
+      "uuid": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
+          "short_id": "9c56fddf237e8eaf"
+        }
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "type": "vless",
@@ -317,7 +364,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
@@ -329,23 +376,23 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 Польша БС 2",
-      "server": "cdn.dobrotogether.fun",
+      "tag": "🇷🇺 Россия БС 1",
+      "server": "188.68.220.111",
       "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.dobrotogether.fun",
+        "server_name": "ru1.node.aleque.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "safari"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/session-ws",
+        "path": "/rw",
         "headers": {
-          "Host": "cdn.dobrotogether.fun"
+          "Host": "ru1.node.aleque.net"
         }
       }
     },
@@ -371,7 +418,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇳🇱 Нидерланды БС 2",
+      "tag": "🇺🇸 США БС 6",
+      "server": "47.251.108.158",
+      "server_port": 443,
+      "uuid": "975fc322-6e38-434b-a53c-d39fed49b9a9",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
+          "short_id": "896f52ba2cfca903"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 Финляндия БС 1",
       "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -393,24 +461,25 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 США БС 5",
-      "server": "47.251.108.158",
+      "tag": "🇫🇮 Финляндия БС 2",
+      "server": "cdn.dobrotogether.fun",
       "server_port": 443,
-      "uuid": "975fc322-6e38-434b-a53c-d39fed49b9a9",
+      "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "cdn.dobrotogether.fun",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
-          "short_id": "896f52ba2cfca903"
+          "fingerprint": "chrome"
         }
       },
-      "flow": "xtls-rprx-vision"
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.dobrotogether.fun"
+        }
+      }
     }
   ],
   "route": {
